@@ -1,0 +1,85 @@
+{
+  "title": "November versus February 2026 baseline",
+  "subtitle": "Billions of current dollars and percent of GDP, fiscal years 2026–2035",
+  "data": "data.csv",
+  "stub": [
+    "row"
+  ],
+  "header": [
+    "column"
+  ],
+  "value": "value",
+  "row_labels": {
+    "FY2027–2035 cumulative deficit": "FY2027–2035 \\\\ cumulative deficit"
+  },
+  "stub_header": "Fiscal year",
+  "row_order": [
+    "FY2026",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031",
+    "FY2032",
+    "FY2033",
+    "FY2034",
+    "FY2035",
+    "FY2027–2035 cumulative deficit"
+  ],
+  "column_order": [
+    "Deficit, Feb ($B)",
+    "Deficit, Nov ($B)",
+    "Change ($B)",
+    "Deficit, Feb (% GDP)",
+    "Deficit, Nov (% GDP)",
+    "Net interest, Feb ($B)",
+    "Net interest, Nov ($B)",
+    "Debt, Feb (% GDP)",
+    "Debt, Nov (% GDP)"
+  ],
+  "format": {
+    "default": {
+      "type": "number",
+      "decimals": 0,
+      "thousands": true
+    },
+    "columns": {
+      "Deficit, Feb (% GDP)": {
+        "decimals": 1
+      },
+      "Deficit, Nov (% GDP)": {
+        "decimals": 1
+      },
+      "Debt, Feb (% GDP)": {
+        "decimals": 1
+      },
+      "Debt, Nov (% GDP)": {
+        "decimals": 1
+      },
+      "Change ($B)": {
+        "prefix": "+"
+      }
+    }
+  },
+  "column_width": {
+    "Deficit, Feb ($B)": 80,
+    "Deficit, Nov ($B)": 80,
+    "Change ($B)": 80,
+    "Deficit, Feb (% GDP)": 80,
+    "Deficit, Nov (% GDP)": 80,
+    "Net interest, Feb ($B)": 80,
+    "Net interest, Nov ($B)": 80,
+    "Debt, Feb (% GDP)": 80,
+    "Debt, Nov (% GDP)": 80
+  },
+  "column_wrap": {
+    "Change ($B)": true
+  },
+  "header_max_lines": 3,
+  "column_align": "center",
+  "sticky": {
+    "firstColumn": true
+  },
+  "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
+  "notes": "FY2026 in the November columns is actual (CBO’s Monthly Budget Review, the Monthly Treasury Statement, Treasury’s Debt to the Penny, BEA); in the February 2026 baseline columns it is the February projection."
+}
