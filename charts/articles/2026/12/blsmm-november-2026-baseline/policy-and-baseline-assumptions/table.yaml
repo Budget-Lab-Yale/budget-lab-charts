@@ -1,0 +1,42 @@
+{
+  "title": "Policy and baseline-evolution assumptions",
+  "subtitle": "How the November baseline treats each factor, and how that treatment changes between vintages",
+  "data": "data.csv",
+  "stub": [
+    "row"
+  ],
+  "header": [
+    "column"
+  ],
+  "value": "value",
+  "stub_header": "Factor",
+  "row_order": [
+    "Tariffs",
+    "Immigration",
+    "Artificial intelligence and productivity",
+    "OBBBA provisions (tax and Medicaid)",
+    "Debt feedback on interest rates and investment",
+    "Interest rates after 2029",
+    "Inflation anchor",
+    "Other means of financing"
+  ],
+  "column_order": [
+    "In the November baseline",
+    "Updating between vintages"
+  ],
+  "format": {
+    "default": {
+      "type": "number",
+      "decimals": 0
+    }
+  },
+  "stub_width": 180,
+  "stub_wrap": true,
+  "column_width": {
+    "In the November baseline": 440,
+    "Updating between vintages": 300
+  },
+  "column_wrap": true,
+  "column_align": "left",
+  "source": "The Budget Lab."
+}
