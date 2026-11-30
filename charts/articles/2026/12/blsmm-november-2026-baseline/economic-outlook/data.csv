@@ -32,7 +32,7 @@ row,column,value,source,source_field
 "Unemployment rate, %",FY2034,4.25937499614288,concept,Unemployment rate | percent | FY2034
 "Unemployment rate, %",FY2035,4.25624999775061,concept,Unemployment rate | percent | FY2035
 "Unemployment rate, %",FY2036,4.25312499867886,concept,Unemployment rate | percent | FY2036
-"Output gap, % of potential GDP",FY2026 (actual),-0.0530303030303007,concept,Output gap | percent of real potential GDP | FY2026 actual
+"Output gap, % of potential GDP",FY2026 (actual),−0.1,concept,Output gap | percent of real potential GDP | FY2026 actual = -0.0530303030303007; shown with U+2212 (owner decision 2026-11-30)
 "Output gap, % of potential GDP",FY2027,0.0657945350667916,concept,Output gap | percent of real potential GDP | FY2027
 "Output gap, % of potential GDP",FY2028,0.0383673071922876,concept,Output gap | percent of real potential GDP | FY2028
 "Output gap, % of potential GDP",FY2029,0.118035614421184,concept,Output gap | percent of real potential GDP | FY2029

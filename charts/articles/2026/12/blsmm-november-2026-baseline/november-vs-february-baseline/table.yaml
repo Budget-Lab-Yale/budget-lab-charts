@@ -77,5 +77,5 @@
   "header_max_lines": 3,
   "column_align": "center",
   "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
-  "notes": "FY2026 in the November columns is actual (Monthly Budget Review, Monthly Treasury Statement, Treasury, BEA); in the February 2026 baseline columns it is the February projection."
+  "notes": "FY2026 in the November columns is actual (CBO’s Monthly Budget Review, the Monthly Treasury Statement, Treasury’s Debt to the Penny, BEA); in the February 2026 baseline columns it is the February projection."
 }
