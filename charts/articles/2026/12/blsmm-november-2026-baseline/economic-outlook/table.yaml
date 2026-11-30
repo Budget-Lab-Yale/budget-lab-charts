@@ -67,6 +67,6 @@
   },
   "header_max_lines": 2,
   "column_align": "center",
-  "source": "The Budget Lab.",
+  "source": "The Budget Lab; CBO; BEA; BLS; Federal Reserve Bank of Philadelphia.",
   "notes": "Population growth, labor force participation, and life expectancy are not modeled. The productivity row is nonfarm business output per hour, the SPF’s concept; the model’s potential productivity, potential GDP per labor-force participant, grows 0.3 percentage points a year slower. FY2026 unemployment is the average of the 11 published months, and FY2026 CPI-U inflation fills October 2025, which BLS did not publish, with the geometric mean of the September and November indexes, as BEA does for PCE prices."
 }

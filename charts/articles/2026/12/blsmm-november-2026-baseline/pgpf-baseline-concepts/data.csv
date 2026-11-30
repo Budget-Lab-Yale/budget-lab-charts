@@ -136,7 +136,7 @@ Output gap,FY2026 (actual),-0.0530303030303007,concept,Output gap | percent of r
 Output gap,FY2027,0.0657945350667916,concept,Output gap | percent of real potential GDP | FY2027
 Output gap,FY2031,0.0356123955948695,concept,Output gap | percent of real potential GDP | FY2031
 Output gap,FY2036,0.00178062091046095,concept,Output gap | percent of real potential GDP | FY2036
-Output gap,Status,"derived (Okun’s law on FY2026 unemployment, then SPF growth)",accepted_view,line 654 (Word text)
+Output gap,Status,"derived (Okun’s law on FY2026 unemployment, then SPF growth through FY2029, closing thereafter)",accepted_view,"line 654 (Word text); owner decision 2026-11-30 replaces Word text 'derived (Okun’s law on FY2026 unemployment, then SPF growth)'"
 Monetary policy rule,Units,,accepted_view,line 656 (Word text; no numeric source)
 Monetary policy rule,FY2026 (actual),Taylor-type rule,accepted_view,line 657 (Word text; row not in the concept table)
 Monetary policy rule,FY2027,,accepted_view,line 658 (Word text; row not in the concept table)

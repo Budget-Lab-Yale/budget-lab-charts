@@ -84,6 +84,6 @@
     "Status": "left"
   },
   "header_max_lines": 2,
-  "source": "The Budget Lab.",
-  "notes": "Every year FY2026–FY2036 is in the accompanying data file (pgpf_baseline_data.xlsx and pgpf_concept_table.csv). FY2026 unemployment is the average of the 11 published months, and FY2026 CPI-U inflation fills October 2025, which BLS did not publish, with the geometric mean of the September and November indexes, as BEA does for PCE prices."
+  "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; BLS; Federal Reserve Bank of Philadelphia.",
+  "notes": "FY2026 unemployment is the average of the 11 published months, and FY2026 CPI-U inflation fills October 2025, which BLS did not publish, with the geometric mean of the September and November indexes, as BEA does for PCE prices."
 }
