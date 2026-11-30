@@ -1,0 +1,31 @@
+{
+  "chartType": "waterfall",
+  "title": "What changed in projected debt since March",
+  "subtitle": "Debt held by the public, percent of GDP, fiscal year 2036",
+  "xAxisType": "categorical",
+  "columns": {
+    "x": "step",
+    "value": "value",
+    "kind": "kind"
+  },
+  "x_order": [
+    "March 2026 (Q1 SPF)",
+    "Economy and data since March (\u22122.04)",
+    "Lower tariff revenue (+1.80)",
+    "Higher interest rates (+3.25)",
+    "November 2026 (Q4 SPF)"
+  ],
+  "value_suffix": "%",
+  "tooltip_decimals": 2,
+  "valueLabels": {
+    "show": true,
+    "decimals": 2
+  },
+  "yAxisPolicy": {
+    "min": 100,
+    "max": 120
+  },
+  "source": "The Budget Lab; CBO; Federal Reserve Bank of Philadelphia.",
+  "note": "The middle bars are changes in percentage points. Each change is a Shapley value, the block's contribution averaged over every order of adding the three blocks. Added first-to-last in the forward and reverse orders, the economy and data contribute \u22122.06 to \u22122.03 points, tariff revenue 1.78 to 1.82, and rates 3.25. The March reference runs the March survey (2026 Q1 SPF) through the same methods as the November baseline, with data as of March and no adjustment for tariff changes. It is not the baseline published in May, which was built with different methods and ended FY2035 at 112.2 percent of GDP. The economy and data bar covers revised history through FY2025, FY2026 actuals, and the November survey's growth, unemployment, and inflation forecasts. The tariff bar counts lost revenue only, with no effects on prices or output. The rate bar replaces the March survey's Treasury bill and 10-year paths with November's. The axis starts at 100 percent.",
+  "data": "data.csv"
+}

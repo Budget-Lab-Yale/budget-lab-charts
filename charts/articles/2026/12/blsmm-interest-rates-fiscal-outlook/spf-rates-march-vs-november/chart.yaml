@@ -1,0 +1,47 @@
+{
+  "chartType": "line",
+  "title": "Interest rates in the March and November baselines",
+  "subtitle": "Annual average rates, percent, fiscal years",
+  "xAxisType": "temporal",
+  "x_ticks": "data",
+  "columns": {
+    "x": "year",
+    "value": "value",
+    "series": "series",
+    "facet": "panel"
+  },
+  "value_suffix": "%",
+  "tooltip_decimals": 2,
+  "x_axis_title": "Fiscal year",
+  "legendPosition": "top",
+  "source": "The Budget Lab; CBO; Federal Reserve Bank of Philadelphia.",
+  "note": "Panels use separate scales. Shading marks the years after FY2029, the last year the surveys forecast. Rates through FY2029 are SPF-implied; after FY2029 they follow our assumptions. Both surveys' 10-year yields are held at their calendar-2029 levels (4.46 percent for November), and both funds rates move over four years to the funds rate's longer-run level, 3.45 percent from FY2033 (CBO's real neutral federal funds rate plus forecasters' long-run inflation expectation). From FY2033 the two funds-rate lines coincide. Holding the November funds rate at the survey's 2029 level instead would raise FY2027\u20132036 deficits by about $160 billion and FY2036 debt by about 0.3 percentage points of GDP. November FY2026 rates are actual; March FY2026 rates are the March projection. The March projection runs the Q1 survey under the November model rules. The effective rate on debt is BLSMM's.",
+  "data": "data.csv",
+  "small_multiples": {
+    "columns": 3,
+    "mode": "per-pane",
+    "pane_order": [
+      "Federal funds rate",
+      "10-year Treasury note",
+      "Effective rate on debt"
+    ]
+  },
+  "series_order": [
+    "November 2026 (Q4 SPF)",
+    "March 2026 (Q1 SPF)"
+  ],
+  "series_styles": {
+    "March 2026 (Q1 SPF)": {
+      "dashed": true
+    }
+  },
+  "annotations": {
+    "bands": [
+      {
+        "start": "2029",
+        "end": "2036",
+        "label": "Extrapolated"
+      }
+    ]
+  }
+}

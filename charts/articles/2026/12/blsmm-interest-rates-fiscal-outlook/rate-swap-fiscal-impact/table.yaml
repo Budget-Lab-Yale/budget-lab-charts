@@ -1,0 +1,56 @@
+{
+  "title": "Fiscal impact of higher interest rates from the March to November SPF",
+  "subtitle": "Holding the November economic outlook fixed",
+  "data": "data.csv",
+  "stub": [
+    "measure"
+  ],
+  "header": [
+    "period"
+  ],
+  "value": "value",
+  "stub_header": "Measure",
+  "row_order": [
+    "10-year Treasury yield (percentage points)",
+    "Annual net interest and deficit ($ billions)",
+    "Cumulative debt held by the public ($ billions)",
+    "Debt held by the public (percentage points of GDP)"
+  ],
+  "column_order": [
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2033",
+    "FY2036",
+    "FY2027–2036"
+  ],
+  "stub_width": 340,
+  "column_width": {
+    "FY2027": 80,
+    "FY2028": 80,
+    "FY2029": 80,
+    "FY2030": 80,
+    "FY2033": 80,
+    "FY2036": 80,
+    "FY2027–2036": 100
+  },
+  "format": {
+    "default": {
+      "type": "number",
+      "decimals": 2,
+      "thousands": true,
+      "prefix": "+"
+    },
+    "rows": {
+      "Annual net interest and deficit ($ billions)": {
+        "decimals": 0
+      },
+      "Cumulative debt held by the public ($ billions)": {
+        "decimals": 0
+      }
+    }
+  },
+  "source": "The Budget Lab; Federal Reserve Bank of Philadelphia.",
+  "notes": "BLSMM runs on the November baseline. Dollar figures are in billions of current dollars. Values report the November baseline minus a counterfactual that substitutes March (2026 Q1) SPF rates (federal funds rate, expected short rate, and term premium; the funds rate moves to its longer-run level after FY2029, like November’s, and the 10-year yield is held at its calendar-2029 level from FY2030 onward) while holding the November output gap, unemployment, and inflation paths fixed. Positive values indicate higher rates, deficits, or debt under November rates."
+}
