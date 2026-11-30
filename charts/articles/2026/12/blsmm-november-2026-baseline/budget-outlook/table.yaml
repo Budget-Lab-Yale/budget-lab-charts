@@ -3,6 +3,7 @@
   "subtitle": "Billions of current dollars and percent of GDP, fiscal years 2026–2036",
   "data": "data.csv",
   "stub": [
+    "group",
     "row"
   ],
   "header": [
@@ -10,22 +11,20 @@
   ],
   "value": "value",
   "stub_header": "Concept",
+  "group_order": [
+    "Total revenues",
+    "Total outlays",
+    "Primary outlays (excluding net interest)",
+    "Net interest",
+    "Primary deficit",
+    "Total deficit",
+    "Debt held by the public (end of year)",
+    "Cumulative total deficit from FY2027"
+  ],
   "row_order": [
-    "Total revenues, $ billions",
-    "Total revenues, % of GDP",
-    "Total outlays, $ billions",
-    "Total outlays, % of GDP",
-    "Primary outlays (excluding net interest), $ billions",
-    "Primary outlays (excluding net interest), % of GDP",
-    "Net interest, $ billions",
-    "Net interest, % of GDP",
-    "Primary deficit, $ billions",
-    "Primary deficit, % of GDP",
-    "Total deficit, $ billions",
-    "Total deficit, % of GDP",
-    "Debt held by the public (end of year), $ billions",
-    "Debt held by the public (end of year), % of GDP",
-    "Cumulative total deficit from FY2027, $ billions"
+    "Billions of dollars",
+    "Percent of GDP",
+    "Percent"
   ],
   "column_order": [
     "FY2026 (actual)",
@@ -47,46 +46,25 @@
       "thousands": true
     },
     "rows": {
-      "Total revenues, $ billions": {
-        "decimals": 0
-      },
-      "Total outlays, $ billions": {
-        "decimals": 0
-      },
-      "Primary outlays (excluding net interest), $ billions": {
-        "decimals": 0
-      },
-      "Net interest, $ billions": {
-        "decimals": 0
-      },
-      "Primary deficit, $ billions": {
-        "decimals": 0
-      },
-      "Total deficit, $ billions": {
-        "decimals": 0
-      },
-      "Debt held by the public (end of year), $ billions": {
-        "decimals": 0
-      },
-      "Cumulative total deficit from FY2027, $ billions": {
+      "Billions of dollars": {
         "decimals": 0
       }
     }
   },
-  "stub_width": 304,
+  "stub_width": 172,
   "stub_wrap": true,
   "column_width": {
-    "FY2026 (actual)": 56,
-    "FY2027": 56,
-    "FY2028": 56,
-    "FY2029": 56,
-    "FY2030": 56,
-    "FY2031": 56,
-    "FY2032": 56,
-    "FY2033": 56,
-    "FY2034": 56,
-    "FY2035": 56,
-    "FY2036": 56
+    "FY2026 (actual)": 68,
+    "FY2027": 68,
+    "FY2028": 68,
+    "FY2029": 68,
+    "FY2030": 68,
+    "FY2031": 68,
+    "FY2032": 68,
+    "FY2033": 68,
+    "FY2034": 68,
+    "FY2035": 68,
+    "FY2036": 68
   },
   "header_max_lines": 2,
   "column_align": "center",

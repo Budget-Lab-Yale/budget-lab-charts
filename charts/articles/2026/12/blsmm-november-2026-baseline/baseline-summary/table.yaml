@@ -3,22 +3,24 @@
   "subtitle": "Billions of current dollars and percent of GDP, fiscal years",
   "data": "data.csv",
   "stub": [
+    "group",
     "row"
   ],
   "header": [
     "column"
   ],
   "value": "value",
+  "group_order": [
+    "Total revenues",
+    "Total outlays",
+    "Total deficit",
+    "Debt held by the public",
+    "Real GDP growth"
+  ],
   "row_order": [
-    "Total revenues, $ billions",
-    "Total revenues, % of GDP",
-    "Total outlays, $ billions",
-    "Total outlays, % of GDP",
-    "Total deficit, $ billions",
-    "Total deficit, % of GDP",
-    "Debt held by the public, $ billions",
-    "Debt held by the public, % of GDP",
-    "Real GDP growth, %"
+    "Billions of dollars",
+    "Percent of GDP",
+    "Percent"
   ],
   "column_order": [
     "FY2026 (actual)",
@@ -34,27 +36,18 @@
       "thousands": true
     },
     "rows": {
-      "Total revenues, $ billions": {
-        "decimals": 0
-      },
-      "Total outlays, $ billions": {
-        "decimals": 0
-      },
-      "Total deficit, $ billions": {
-        "decimals": 0
-      },
-      "Debt held by the public, $ billions": {
+      "Billions of dollars": {
         "decimals": 0
       }
     }
   },
-  "stub_width": 340,
+  "stub_width": 190,
   "column_width": {
-    "FY2026 (actual)": 116,
-    "FY2027": 116,
-    "FY2031": 116,
-    "FY2036": 116,
-    "FY2027–2036": 116
+    "FY2026 (actual)": 146,
+    "FY2027": 146,
+    "FY2031": 146,
+    "FY2036": 146,
+    "FY2027–2036": 146
   },
   "column_align": "center",
   "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
