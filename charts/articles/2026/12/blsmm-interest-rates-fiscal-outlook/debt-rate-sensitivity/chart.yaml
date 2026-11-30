@@ -1,0 +1,36 @@
+{
+  "chartType": "line",
+  "title": "Debt held by the public under alternative rate paths",
+  "subtitle": "Percent of GDP, fiscal years 2026\u20132036",
+  "xAxisType": "temporal",
+  "x_ticks": "data",
+  "columns": {
+    "x": "year",
+    "value": "value",
+    "series": "series"
+  },
+  "value_suffix": "%",
+  "tooltip_decimals": 1,
+  "x_axis_title": "Fiscal year",
+  "legendPosition": "top",
+  "source": "The Budget Lab; CBO; Federal Reserve Bank of Philadelphia.",
+  "note": "Short- and long-term rates shift by \u00b11 percentage point in FY2027\u20132036; the effective rate on debt adjusts gradually. The February CBO path replaces the survey's funds rate, 10-year yield, and term premium with those of BLSMM's February CBO calibration. Other macroeconomic paths are held fixed. These are sensitivity scenarios, not confidence bounds.",
+  "data": "data.csv",
+  "series_order": [
+    "November baseline",
+    "Rates +1 percentage point",
+    "Rates \u22121 percentage point",
+    "February CBO rates"
+  ],
+  "series_styles": {
+    "Rates +1 percentage point": {
+      "dashed": true
+    },
+    "Rates \u22121 percentage point": {
+      "dashed": true
+    },
+    "February CBO rates": {
+      "dashed": true
+    }
+  }
+}
