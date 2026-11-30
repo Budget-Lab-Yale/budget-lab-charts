@@ -408,6 +408,23 @@
     "tags": []
   },
   {
+    "id": "blsmm-november-2026-baseline/baseline-concepts",
+    "kind": "oneoff",
+    "collection": "blsmm-november-2026-baseline",
+    "collectionTitle": "The Budget Lab Small Macro Model: November 2026 Baseline",
+    "title": "Baseline concepts",
+    "eyebrow": "",
+    "date": "2026-12-01",
+    "created": "",
+    "cadence": "",
+    "url": "",
+    "order": -1,
+    "path": "charts/articles/2026/12/blsmm-november-2026-baseline/baseline-concepts/table.yaml",
+    "dataPath": "charts/articles/2026/12/blsmm-november-2026-baseline/baseline-concepts/data.csv",
+    "hasData": true,
+    "tags": []
+  },
+  {
     "id": "blsmm-november-2026-baseline/baseline-summary",
     "kind": "oneoff",
     "collection": "blsmm-november-2026-baseline",
@@ -506,23 +523,6 @@
     "order": 7,
     "path": "charts/articles/2026/12/blsmm-november-2026-baseline/november-vs-february-baseline/table.yaml",
     "dataPath": "charts/articles/2026/12/blsmm-november-2026-baseline/november-vs-february-baseline/data.csv",
-    "hasData": true,
-    "tags": []
-  },
-  {
-    "id": "blsmm-november-2026-baseline/pgpf-baseline-concepts",
-    "kind": "oneoff",
-    "collection": "blsmm-november-2026-baseline",
-    "collectionTitle": "The Budget Lab Small Macro Model: November 2026 Baseline",
-    "title": "Baseline concepts",
-    "eyebrow": "Table 4",
-    "date": "2026-12-01",
-    "created": "",
-    "cadence": "",
-    "url": "",
-    "order": 6,
-    "path": "charts/articles/2026/12/blsmm-november-2026-baseline/pgpf-baseline-concepts/table.yaml",
-    "dataPath": "charts/articles/2026/12/blsmm-november-2026-baseline/pgpf-baseline-concepts/data.csv",
     "hasData": true,
     "tags": []
   },
