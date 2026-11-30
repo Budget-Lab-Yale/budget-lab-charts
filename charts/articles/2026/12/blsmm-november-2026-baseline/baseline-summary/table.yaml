@@ -10,6 +10,9 @@
     "column"
   ],
   "value": "value",
+  "column_labels": {
+    "FY2026 (actual)": "FY2026 \\\\ (actual)"
+  },
   "group_order": [
     "Total revenues",
     "Total outlays",
@@ -41,15 +44,10 @@
       }
     }
   },
-  "stub_width": 190,
-  "column_width": {
-    "FY2026 (actual)": 146,
-    "FY2027": 146,
-    "FY2031": 146,
-    "FY2036": 146,
-    "FY2027–2036": 146
-  },
   "column_align": "center",
+  "sticky": {
+    "firstColumn": true
+  },
   "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
   "notes": "FY2026 receipts, outlays, and deficit are CBO’s Monthly Budget Review totals; FY2026 debt is Treasury’s Debt to the Penny."
 }

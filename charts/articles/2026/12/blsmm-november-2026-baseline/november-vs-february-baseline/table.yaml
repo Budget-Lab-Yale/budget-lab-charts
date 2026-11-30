@@ -9,6 +9,9 @@
     "column"
   ],
   "value": "value",
+  "row_labels": {
+    "FY2027–2035 cumulative deficit": "FY2027–2035 \\\\ cumulative deficit"
+  },
   "stub_header": "Fiscal year",
   "row_order": [
     "FY2026",
@@ -58,8 +61,6 @@
       }
     }
   },
-  "stub_width": 200,
-  "stub_wrap": true,
   "column_width": {
     "Deficit, Feb ($B)": 80,
     "Deficit, Nov ($B)": 80,
@@ -76,6 +77,9 @@
   },
   "header_max_lines": 3,
   "column_align": "center",
+  "sticky": {
+    "firstColumn": true
+  },
   "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
   "notes": "FY2026 in the November columns is actual (CBO’s Monthly Budget Review, the Monthly Treasury Statement, Treasury’s Debt to the Penny, BEA); in the February 2026 baseline columns it is the February projection."
 }
