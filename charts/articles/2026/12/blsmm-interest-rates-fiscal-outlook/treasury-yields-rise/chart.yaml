@@ -1,0 +1,46 @@
+{
+  "chartType": "line",
+  "title": "The 10-year Treasury yield rose about 1 point in 2026",
+  "subtitle": "Daily market yield on 10-year Treasury notes, percent",
+  "xAxisType": "temporal",
+  "columns": {
+    "x": "date",
+    "value": "value",
+    "series": "series"
+  },
+  "series_order": [
+    "10-year Treasury yield"
+  ],
+  "value_suffix": "%",
+  "tooltip_decimals": 2,
+  "tooltip_x_format": "%b %-d, %Y",
+  "source": "Board of Governors of the Federal Reserve System, H.15, via FRED; CBO; Federal Reserve Bank of Philadelphia.",
+  "note": "Constant-maturity yield, through November 16, 2026. Dashed lines mark the date CBO completed the economic forecast in its February 2026 Budget and Economic Outlook (December 3, 2025) and the response deadlines for the March (2026 Q1) and November (2026 Q4) Surveys of Professional Forecasters (March 2 and November 11, 2026).",
+  "data": "data.csv",
+  "annotations": {
+    "xAxis": [
+      {
+        "x": "2025-12-03",
+        "label": "CBO forecast",
+        "labelSide": "left"
+      },
+      {
+        "x": "2026-03-02",
+        "label": "March survey",
+        "labelSide": "right"
+      },
+      {
+        "x": "2026-11-11",
+        "label": "November survey",
+        "labelSide": "left",
+        "labelPosition": "bottom"
+      }
+    ]
+  },
+  "x_ticks": [
+    "2023-01-03",
+    "2024-01-01",
+    "2025-01-01",
+    "2026-01-01"
+  ]
+}

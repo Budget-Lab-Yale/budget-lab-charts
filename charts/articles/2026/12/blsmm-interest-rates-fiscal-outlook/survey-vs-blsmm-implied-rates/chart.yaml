@@ -1,0 +1,41 @@
+{
+  "chartType": "line",
+  "title": "Survey and model-implied interest rates",
+  "subtitle": "Annual average rates, percent, fiscal years",
+  "xAxisType": "temporal",
+  "x_ticks": "data",
+  "columns": {
+    "x": "year",
+    "value": "value",
+    "series": "series",
+    "facet": "panel"
+  },
+  "value_suffix": "%",
+  "tooltip_decimals": 2,
+  "x_axis_title": "Fiscal year",
+  "legendPosition": "top",
+  "source": "The Budget Lab; CBO; Federal Reserve Bank of Philadelphia.",
+  "note": "Panels use separate scales. Model-implied rates apply BLSMM's rate equations to the November paths for the output gap, unemployment, and inflation, keeping the March term premium and the March equations' residuals. FY2026 is actual for the November and model-implied paths and projected for March. Survey rates after FY2029 are extrapolated. By assumption, both surveys' 10-year yields are held at their calendar-2029 levels, and both funds rates move over four years to the funds rate's longer-run level, 3.45 percent from FY2033. From FY2033 the two funds-rate lines coincide. The March projection runs the Q1 survey under the November model rules.",
+  "data": "data.csv",
+  "small_multiples": {
+    "columns": 2,
+    "mode": "per-pane",
+    "pane_order": [
+      "Federal funds rate",
+      "10-year Treasury note"
+    ]
+  },
+  "series_order": [
+    "November 2026 (Q4 SPF)",
+    "March 2026 (Q1 SPF)",
+    "Model-implied, November economy"
+  ],
+  "series_styles": {
+    "March 2026 (Q1 SPF)": {
+      "dashed": true
+    },
+    "Model-implied, November economy": {
+      "dashed": true
+    }
+  }
+}
