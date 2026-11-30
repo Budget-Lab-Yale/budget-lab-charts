@@ -1,0 +1,62 @@
+{
+  "title": "Summary of the November 2026 baseline",
+  "subtitle": "Billions of current dollars and percent of GDP, fiscal years",
+  "data": "data.csv",
+  "stub": [
+    "row"
+  ],
+  "header": [
+    "column"
+  ],
+  "value": "value",
+  "row_order": [
+    "Total revenues, $ billions",
+    "Total revenues, % of GDP",
+    "Total outlays, $ billions",
+    "Total outlays, % of GDP",
+    "Total deficit, $ billions",
+    "Total deficit, % of GDP",
+    "Debt held by the public, $ billions",
+    "Debt held by the public, % of GDP",
+    "Real GDP growth, %"
+  ],
+  "column_order": [
+    "FY2026 (actual)",
+    "FY2027",
+    "FY2031",
+    "FY2036",
+    "FY2027–2036"
+  ],
+  "format": {
+    "default": {
+      "type": "number",
+      "decimals": 1,
+      "thousands": true
+    },
+    "rows": {
+      "Total revenues, $ billions": {
+        "decimals": 0
+      },
+      "Total outlays, $ billions": {
+        "decimals": 0
+      },
+      "Total deficit, $ billions": {
+        "decimals": 0
+      },
+      "Debt held by the public, $ billions": {
+        "decimals": 0
+      }
+    }
+  },
+  "stub_width": 340,
+  "column_width": {
+    "FY2026 (actual)": 116,
+    "FY2027": 116,
+    "FY2031": 116,
+    "FY2036": 116,
+    "FY2027–2036": 116
+  },
+  "column_align": "center",
+  "source": "The Budget Lab; CBO; U.S. Department of the Treasury.",
+  "notes": "FY2026 receipts, outlays, and deficit are CBO’s Monthly Budget Review totals; FY2026 debt is Treasury’s Debt to the Penny."
+}
