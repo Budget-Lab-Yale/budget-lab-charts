@@ -92,6 +92,33 @@
     "blsmm-interest-rates-fiscal-outlook/treasury-yields-rise": {
       "hash": "c420c382596a6181583be80bad274eec02730e05454ef5b5757b6fe52d042d7d"
     },
+    "blsmm-november-2026-baseline/baseline-concepts": {
+      "hash": "7d816dde9c447bdefbe620b1d19459f7a4f2b0d4401ff6c5b8cced2487deac96"
+    },
+    "blsmm-november-2026-baseline/baseline-summary": {
+      "hash": "babef56d4bc9bcff25b4127ee2c54d89d26f61dce23acf61c37b842605a41df3"
+    },
+    "blsmm-november-2026-baseline/budget-outlook": {
+      "hash": "b7fd77ab85e4c9a719e7c88da8a152b50f30cc2431073333898ce35a996c48a6"
+    },
+    "blsmm-november-2026-baseline/deficit-and-debt": {
+      "hash": "db48183a6b1cae31812f9ab10e20cdd8e8a166e58af8f94a9c6dd7171878afcf"
+    },
+    "blsmm-november-2026-baseline/deficit-and-debt-november-vs-february": {
+      "hash": "ed10b6753aaddc7bd53f00b0245a11ee1a0212991cbae7c81a003eb888e32b7c"
+    },
+    "blsmm-november-2026-baseline/economic-outlook": {
+      "hash": "09eb32bef12833174068d1aaf7f484b4e5b288f89a2d994abb045bd1bd2aa9b7"
+    },
+    "blsmm-november-2026-baseline/november-vs-february-baseline": {
+      "hash": "8bd24ccbb774ed68088f410799e6d009e533a311f67e1315e1b2eaefcbf57573"
+    },
+    "blsmm-november-2026-baseline/policy-and-baseline-assumptions": {
+      "hash": "b95ed43b9ccf060e4cd5b0873352f4e0f404284a2b268b398a94b86eb1fffc39"
+    },
+    "blsmm-november-2026-baseline/receipts-outlays-net-interest": {
+      "hash": "61a3831053e71e78a0430c8256eae9c7e4e31ea35fce55af1107b36a3b42920f"
+    },
     "ces-qcew-benchmark-revisions/final-v-prelim": {
       "hash": "57bd5cee008cb6e36fdb026116c18bcda9d39571b31fd331b69adf080cd25f46"
     },
