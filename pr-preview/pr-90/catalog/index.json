@@ -1173,23 +1173,6 @@
     "tags": []
   },
   {
-    "id": "rapid-adoption-ai-firms/btos-adoption-by-firm-size",
-    "kind": "oneoff",
-    "collection": "rapid-adoption-ai-firms",
-    "collectionTitle": "The Rapid Adoption of AI by Firms",
-    "title": "AI adoption rate by firm size: {size}",
-    "eyebrow": "",
-    "date": "2026-12-01",
-    "created": "",
-    "cadence": "",
-    "url": "https://budgetlab.yale.edu/research/rapid-adoption-ai-firms",
-    "order": -1,
-    "path": "charts/articles/2026/12/rapid-adoption-ai-firms/btos-adoption-by-firm-size/chart.yaml",
-    "dataPath": "charts/articles/2026/12/rapid-adoption-ai-firms/btos-adoption-by-firm-size/data.csv",
-    "hasData": true,
-    "tags": []
-  },
-  {
     "id": "rapid-adoption-ai-firms/btos-adoption-by-industry",
     "kind": "oneoff",
     "collection": "rapid-adoption-ai-firms",
