@@ -23,6 +23,12 @@
  *     absurd, and no archive spec sets it, so it stays out until house style rules on waterfalls.
  *   - `barStack.mono.base` needs no help: `monoBaseError` already restricts it to the 7 hue
  *     families plus the 4 aliases, which IS ramp membership.
+ *   - `series_ramp` needs no help either: the engine's schema limits it to the same hue families
+ *     and aliases, and the shades it picks are tiers or engine-computed in-betweens.
+ *   - `series_groups[].color` colours CONTEXT series drawn beneath the story lines. Its default is
+ *     the annotation neutral (#BBBBBB), and `grey` is the natural explicit value, so ramp membership
+ *     is the wrong test for it. `palette: extended` hues are engine-computed, never authored. Both
+ *     stay out, as `title_selectors` does below.
  *   - Fields are matched by an explicit allow-list, never by a `/colou?r/` key regex —
  *     `color_legend_title` holds a legend heading ("AI speed") and a regex would fail two
  *     published figures on it.
