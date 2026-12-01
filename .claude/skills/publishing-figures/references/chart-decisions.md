@@ -168,6 +168,17 @@ Note that CONFIG-SPEC.md lists `black`, `grey`, `navy`, `sky` together under "Ne
 That is a statement of what the engine *accepts*, not of what a figure *should* use. The engine
 resolves all of them; only the ramp belongs in `series_colors`.
 
+Three engine options change the assignment without naming colours, so they need no override
+reason:
+
+- **Ordered categories** (firm size, income group, age band): `series_ramp: <hue>` instead of a
+  hand-picked list of tiers. Up to seven series use tonal tiers only.
+- **Many context series** behind one or two lines that carry the story: `series_groups`, which
+  draws the group in the neutral annotation grey by default.
+- **More than 14 series** that must each be told apart: `palette: extended`. The extra hues are
+  computed by the engine (not tokens, which is allowed for computed colours) and are less distinct
+  than the ramp.
+
 ### When an override is legitimate
 
 A closed list. If the request is not one of these, it is a preference — offer the default instead.
@@ -234,6 +245,20 @@ quarterly one.
 - `series_labels` — display names; keep raw CSV keys and rename here rather than editing data.
 - `series_styles: {key: {dashed: true}}` — projections/counterfactuals; for actual forecast
   rows prefer `projected_field` (a data column flagging projected observations).
+  `{bold: true}` (line charts only) draws a 3px line over the other lines — for an overall or total
+  line among many component lines.
+- `series_groups: [{label, series: [keys] | rest, color?}]` (line and scatter only) — many series
+  drawn in one colour (default the light annotation grey) beneath the rest, sharing one legend row.
+  Use it for context lines: every industry behind the total. `rest` takes every series no other
+  group lists and that has no `series_colors` entry.
+- `series_ramp: <hue>` — ordered categories (size classes, income groups, cohorts) in evenly spaced
+  shades of one ramp hue, light to dark in `series_order`. See [Colors](#colors).
+- `palette: extended` — more than 14 series: series 15 and on get engine-computed hues instead of
+  repeating the light tier. Past about 7 lines, consider `series_groups` or a selector first.
+- `title_selectors.<key>.column` — a title dropdown that filters the rows drawn (e.g. one industry
+  against the overall line). Rows whose `column` cell is blank show under every option; an option
+  with `all: true` shows every row. Axes and colours stay fixed across options. Details and
+  validation rules: ENGINE-CONFIG-SPEC.md § Inline title selector.
 - `confidence_bands: [{series, lower, upper}]` — lower/upper are CSV column names.
 - `small_multiples` — requires `columns.facet`; then `columns`, `pane_order`, `pane_titles`. A
   horizontal `bar`, `stacked` or `dumbbell` makes no panes and draws facets as groups instead (see

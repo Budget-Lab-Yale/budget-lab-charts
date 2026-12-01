@@ -22,7 +22,7 @@
     "slides:preflight": "node scripts/slides/preflight.mjs"
   },
   "dependencies": {
-    "budget-lab-chart-engine": "github:Budget-Lab-Yale/budget-lab-chart-engine#v1.20.0",
+    "budget-lab-chart-engine": "github:Budget-Lab-Yale/budget-lab-chart-engine#e72e4f6",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
