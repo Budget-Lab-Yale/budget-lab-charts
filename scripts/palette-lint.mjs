@@ -56,7 +56,7 @@ export const SERIES_COLOR_FIELDS = ["series_colors", "category_colors", "bar_col
 /**
  * Documented exceptions. An off-ramp series color fails until it is listed HERE with a reason, so
  * every exception is a reviewed decision that shows up in a diff rather than a silent override.
- * Empty today: the archive is fully on-ramp.
+ * The only entries are the overall/total lines of rapid-adoption-ai-firms (see their reason).
  *
  * Shape: { spec, field, key, value, reason }
  *   spec  — repo-relative posix path of the spec file
@@ -64,7 +64,17 @@ export const SERIES_COLOR_FIELDS = ["series_colors", "category_colors", "bar_col
  *   key   — the series/category name, or null for the scalar `bar_color`
  *   value — the exact value being allowed
  */
-export const PALETTE_EXCEPTIONS = [];
+const TOTAL_LINE_REASON =
+  "Overall/total line drawn bold black over the industry lines, as in the published jolts-btos figures it reproduces: black is the total-line role colour, used here for exactly that.";
+
+export const PALETTE_EXCEPTIONS = [
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/btos-adoption-by-industry/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/btos-adoption-by-firm-size/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/jolts-hire-rate/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/jolts-layoff-rate/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/hires-vs-ai-adoption/chart.yaml", field: "series_colors", key: "Total private", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/layoffs-vs-ai-adoption/chart.yaml", field: "series_colors", key: "Total private", value: "black", reason: TOTAL_LINE_REASON },
+];
 
 /**
  * Problems with the exception LIST itself, checked once per run rather than per spec.

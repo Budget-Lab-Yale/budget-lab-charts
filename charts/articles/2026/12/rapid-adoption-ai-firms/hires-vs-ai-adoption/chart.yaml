@@ -1,0 +1,52 @@
+chartType: scatter
+xAxisType: numeric
+title: "Hires rate vs. AI adoption: {industry}"
+subtitle: Vertical is hiring rate (level) and horizontal is AI adoption, each point is an industry-quarter
+columns:
+  x: ai_share
+  value: value
+  series: industry
+  point_label: quarter
+x_axis_title: Share using AI (quarterly mean)
+y_axis_title: Hires rate (quarterly mean)
+palette: extended
+series_order:
+  - Total private
+  - Mining and logging
+  - Construction
+  - Manufacturing
+  - Wholesale trade
+  - Retail trade
+  - Transportation, warehousing, and utilities
+  - Information
+  - Finance and insurance
+  - Real estate and rental and leasing
+  - Professional and business services
+  - Private educational services
+  - Health care and social assistance
+  - Arts, entertainment, and recreation
+  - Accommodation and food services
+  - Other services
+series_colors:
+  Total private: black
+title_selectors:
+  industry:
+    column: industry_pick
+    options:
+      - id: Mining and logging
+      - id: Construction
+      - id: Manufacturing
+      - id: Wholesale trade
+      - id: Retail trade
+      - id: Transportation, warehousing, and utilities
+      - id: Information
+      - id: Finance and insurance
+      - id: Real estate and rental and leasing
+      - id: Professional and business services
+      - id: Private educational services
+      - id: Health care and social assistance
+      - id: Arts, entertainment, and recreation
+      - id: Accommodation and food services
+      - id: Other services
+source: U.S. Census Bureau, Business Trends and Outlook Survey (BTOS); U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS); Authors' calculations.
+data: data.csv
