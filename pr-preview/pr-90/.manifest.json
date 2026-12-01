@@ -1,0 +1,312 @@
+{
+  "renderVersion": "engine:git+ssh://git@github.com/Budget-Lab-Yale/budget-lab-chart-engine.git#e72e4f681d84ff849c8181077453aa849fcc30a9|thumbs:1|fonts:1",
+  "engineVersion": "1.21.0",
+  "charts": {
+    "ai-fiscal/atr-by-decile": {
+      "hash": "d83a49552c9cd251fbcfe0b751a9104a989f5e2788c685825c51841e5f2b794c"
+    },
+    "ai-fiscal/debt-to-gdp": {
+      "hash": "0e2e494b7f58a3484ef32a7fc971d9d9a27c1b450ff6ef336bc7ff419fe1d017"
+    },
+    "ai-fiscal/gdp-growth-history": {
+      "hash": "f72b65e663797ad125a18faec71e298f995e4e9fd283fbb16328bb88e994a660"
+    },
+    "ai-fiscal/inequality-gini": {
+      "hash": "d0ddb4e63d34abe6327476165018d9157cc9580e810988ee46dbf92188ae87e2"
+    },
+    "ai-fiscal/key-parameters": {
+      "hash": "92dc58b0b277018cb0bd43746c53505d98099d354b2985c37c49f5e481866852"
+    },
+    "ai-fiscal/key-parameters-symbols": {
+      "hash": "b3dd37db43677c9f827501da4ecaeb2c4b5f9d22d22438069b606da25797ff1c"
+    },
+    "ai-fiscal/labor-share-history": {
+      "hash": "c8a589c0a65f4c088207ac0962da68c65ea03965f1238b1e31128b25352c80a4"
+    },
+    "ai-fiscal/revenue-by-income-type": {
+      "hash": "10a2823b636b845c2f87bbe0a0b0cb1d86efdd4460af833236b65fcd9d28c2cf"
+    },
+    "ai-fiscal/revenue-by-instrument": {
+      "hash": "ad0f6f39cc940b66abfc18e2d1d568765a77268188679a5b107117d2c697f47d"
+    },
+    "ai-fiscal/revenue-fixed-vs-reallocated": {
+      "hash": "d870cef50617cdb5fd8a2a9ece8e44d5f9cd38ceafd401a134b124f3a2367c65"
+    },
+    "ai-fiscal/revenue-headline": {
+      "hash": "f2291bc7cf4f46b9656c1d15735781426f81b5455ae986cf41a1782f73106102"
+    },
+    "ai-fiscal/revenue-vs-factor-income": {
+      "hash": "bda9193a170c215f2a8c72ded853237dd27ee7b13664a83d1ed8f3f6243dbfe7"
+    },
+    "ai-fiscal/revenue-vs-pretax-income": {
+      "hash": "8caf2dc2b92438f2e4677c6fcbc053f62ca5ddaee0a99b11c6bcf311c8cd46d2"
+    },
+    "atus-childcare/childcare-by-activity": {
+      "hash": "f3e4fc08c3160d4c5126329a980dbd859236598879639364a50bc1057c5ba0df"
+    },
+    "atus-childcare/childcare-by-cohort-all-adults": {
+      "hash": "61c6bdea97e0388fd67448d17e06d05ff93a08fbc4c4bfc4be93f5253c3c1bd6"
+    },
+    "atus-childcare/childcare-by-cohort-parents": {
+      "hash": "29d34503a13b7ace7bab2eac8ea7418bfaa182ab54d590fd3ae7002d308f2c76"
+    },
+    "atus-childcare/childcare-by-household-type": {
+      "hash": "947d72385390ccc1a05d4e3da4593f875f7292cea25a30ad405f1c86503ff8c6"
+    },
+    "atus-childcare/childcare-by-household-type-and-child-age": {
+      "hash": "af042e3958cd8993fdec589ddd69a0915540bf18c5de9e998b684bff5843be8f"
+    },
+    "atus-childcare/childcare-by-sex-and-child-age": {
+      "hash": "9928db53930666c5e29e8d33ca16055519f4e3f46d40ef6ad7258b520585b2c7"
+    },
+    "atus-childcare/leisure-by-cohort": {
+      "hash": "2f5e5c8986e1682f23ec8fd00d8dba3cb6e57389a8258f5b19b3736e94d41a03"
+    },
+    "atus-childcare/leisure-by-household-type": {
+      "hash": "26fcf1a2986d62cff0be9c702d44c70be5525a69dcee168c5773588295c83afe"
+    },
+    "atus-childcare/work-by-cohort-parents": {
+      "hash": "40c6af363635dd4e477abc06fd9dfcdc1fb441de95e5914bd045048f418a4d84"
+    },
+    "atus-childcare/work-by-household-type": {
+      "hash": "e5fdb6084a1e0a0bea175d0d63bcef708d5dbc7d81622c6f9aae52aa246e19c2"
+    },
+    "atus-childcare/work-by-youngest-child-age": {
+      "hash": "05249330ccc610139972f8b2c780074f9773a310b2a0191b88aa8c1f52f6b43b"
+    },
+    "blsmm-interest-rates-fiscal-outlook/debt-rate-sensitivity": {
+      "hash": "2b214c84bccf546b5027afd064c03769b2beaf57dbaf80e24f57d2d91691f28a"
+    },
+    "blsmm-interest-rates-fiscal-outlook/debt-waterfall-march-to-november": {
+      "hash": "65432f486a785ac166c88d2f2ab604f83d1819ce9b751ec94e47ca1c1ca349b2"
+    },
+    "blsmm-interest-rates-fiscal-outlook/rate-swap-fiscal-impact": {
+      "hash": "32059e2da49a4d7850cc56f26471a9fa9b2077ad6f8ac3bc1549c6eb3ec366f2"
+    },
+    "blsmm-interest-rates-fiscal-outlook/spf-rates-march-vs-november": {
+      "hash": "8d2babcd73c24dd09bd8c2f35e2b3eeb4b9a6542564eb218f0952d215a64771f"
+    },
+    "blsmm-interest-rates-fiscal-outlook/survey-vs-blsmm-implied-rates": {
+      "hash": "f27658a23134f48528e4c4a016b94f6de520557e5ca77be4e4d0db64f71466e4"
+    },
+    "blsmm-interest-rates-fiscal-outlook/treasury-yields-rise": {
+      "hash": "a15ee506bcab0c1c7f2ac94007453621470e18b1ca61d9a315ebe7860acfd87d"
+    },
+    "blsmm-november-2026-baseline/baseline-concepts": {
+      "hash": "1b90fd17ff16c72895c1f85921554bf283742fabe21deb142b7bfd5c2c24f6a7"
+    },
+    "blsmm-november-2026-baseline/baseline-summary": {
+      "hash": "c97a3399eeaebe58c67abb2835fb2ffd95f1aaafa469249b8d34ade87a974df5"
+    },
+    "blsmm-november-2026-baseline/budget-outlook": {
+      "hash": "521dd076b382781dc53c97adc9e1f0131a429733dbb139e4db4a7721c8011c15"
+    },
+    "blsmm-november-2026-baseline/deficit-and-debt": {
+      "hash": "5232edb5b18d411c74deeffaa7f0eb53e14bd969224bfc6c292033716d2f7805"
+    },
+    "blsmm-november-2026-baseline/deficit-and-debt-november-vs-february": {
+      "hash": "8484f6adc8bd3919b9101afd68bdd8802e50bd0fd43227b51414df5c42bb065f"
+    },
+    "blsmm-november-2026-baseline/economic-outlook": {
+      "hash": "9249ef632b8ce9cba052ec713b436726eb6ed79c7c903b96a4817901ae898930"
+    },
+    "blsmm-november-2026-baseline/november-vs-february-baseline": {
+      "hash": "1609d5ab3ec5fc23e3cc886b714a6e4f11bf11b70859991a0f2aac34fd52fb57"
+    },
+    "blsmm-november-2026-baseline/policy-and-baseline-assumptions": {
+      "hash": "24e6f473002c65eee5a1d456a31e22d55b6e05c7aa6efdc1d960d8ccd0e2f472"
+    },
+    "blsmm-november-2026-baseline/receipts-outlays-net-interest": {
+      "hash": "da9b31fad6c2a3c815bd6efbb8381875220ad069f11c4cc14827b68cb7acfa34"
+    },
+    "ces-qcew-benchmark-revisions/final-v-prelim": {
+      "hash": "4a414d2959a54e6b04d9b04fbafcff51629db18e9516118c089a36957188292f"
+    },
+    "ces-qcew-benchmark-revisions/regressions": {
+      "hash": "3bcd291f05dd763ca5e17854da359c8f9730123c43c41d65e414c6f14119c863"
+    },
+    "ces-qcew-benchmark-revisions/revisions-since-2015": {
+      "hash": "a8e513905ab9f40ec6cb4746bdfc8c1e1705369569e90709d85caa274f28466f"
+    },
+    "deficit-management-scorecard/deviation-distribution": {
+      "hash": "0de5dbcca309e582678c040967775aeaf26f4fd6710389c3af6e7fa9e74a9511"
+    },
+    "deficit-management-scorecard/required-deficit-reduction": {
+      "hash": "9e47d782c1606b1c6f26bae156d1dc7913e9c92d76a2feb70883846f857bee71"
+    },
+    "deficit-management-scorecard/scorecard-scatter": {
+      "hash": "67d3727f5c13f5ec67c576823aa49c1cfd27f17bb332ef8b0934c0effe070911"
+    },
+    "ecec-macro/full-workforce-gdp-by-estimate": {
+      "hash": "93e8ed19d77416461f252aaa14fb0378cec7a25b23b11e8f4fccc1b06dd7f64f"
+    },
+    "ecec-macro/full-workforce-gdp-universal": {
+      "hash": "1d1a01316f080b28979b1a9eb16a12ae283b213ab362aa447fbb9b017cd31f70"
+    },
+    "ecec-macro/funding-requirement-by-policy": {
+      "hash": "fc5a813629ee028fc06e668a6a10e471d8bb48abbaff91741da83e868741b69e"
+    },
+    "ecec-macro/funding-requirement-universal": {
+      "hash": "66868e973a51a8c08b50cb8840c62a5202940fc13a96dc347f7930a39a4bc396"
+    },
+    "ecec-macro/methods-macro-assumptions": {
+      "hash": "5a50c987baa0eda614b3cd5cccc1ccaeaec4714d1fba00c66e2e2e14369ccee1"
+    },
+    "ecec-macro/methods-parental-assumptions": {
+      "hash": "8aa92bb9780ca25868da12269e3c1c3be299926bb104f021825a558daf63f81f"
+    },
+    "ecec-macro/methods-receipt-assumptions": {
+      "hash": "4fd4b5f7b0ce69cecdfb2d1f2a65623c0fb1d26033c206d258c6a2f73cfc1d03"
+    },
+    "ecec-macro/parental-contributions-by-policy": {
+      "hash": "e39c574b1cd4dc4e4da1d3739c9dfe4683bb3f23e9d771f6249ba87f1308e600"
+    },
+    "ecec-macro/parental-contributions-universal": {
+      "hash": "3cced8aa75ee1fef69fe417ce448b28ab19e838ddfd4a809be17c26cbc8a4e2f"
+    },
+    "ecec-macro/parents-and-children-contributions": {
+      "hash": "53a7d910a82e319fe97c34fa6ec51d3ec4e1a5842fb4d33b3c1af59c97307ec3"
+    },
+    "ecec-macro/potential-gdp-2055-by-financing": {
+      "hash": "de62e587ff3d8f09a925526865ac9a5a526f0029be2cbf7d349865566e6149af"
+    },
+    "ecec-macro/potential-gdp-financing-paths": {
+      "hash": "bb87a16eacbb623e3d762543f10dd2cda8ab78f3116991945f541d69a0fe35e2"
+    },
+    "ecec-macro/work-response-2030": {
+      "hash": "39a2173240de3a8cb61042112323a22babb88c98c55f67c9f24b7a54214c854f"
+    },
+    "ecec-macro/workforce-timing": {
+      "hash": "f18a19f18332d367d66c6ef98ee9581d99b0ef49e90e88dadf5f538f0031495a"
+    },
+    "emp-dispersion/lfp-by-education": {
+      "hash": "52fe73babc80637db9ea2698965f9b64969d85206a06632f8dae48706aeffd4c"
+    },
+    "emp-dispersion/lfp-quintiles-rf": {
+      "hash": "4d4eb18ee9ff6092a68f44b7b5fd2fcb07a8074d6d0379331fa108f49b4771f1"
+    },
+    "emp-dispersion/lfp-quintiles-rf-contemporaneous": {
+      "hash": "e723a43b35cf4b52b712fbfea823059d02c75408a0b55d62feda8cc89ff9f589"
+    },
+    "emp-dispersion/quintile-characteristics": {
+      "hash": "1b91ebeaf887e510fd64c0e1ae7216becee918f1d9c53bc0e2d3539219f5b7f2"
+    },
+    "emp-dispersion/unemployment-quintiles-rf": {
+      "hash": "ea53991e37842eb6a788949bd9487f79b9018770cfaa97046af2c96ce319cece"
+    },
+    "emp-dispersion/unemployment-quintiles-rf-contemporaneous": {
+      "hash": "8a153ec1fcbbc9db84c3ae824828a552a3cb1d5af7d50c6a6bc631a33518f902"
+    },
+    "nov-jobs-preview/college-inflation": {
+      "hash": "80e0c115e8f462618de57f41048148fc86774db064ddab9cd930cabbef1c4fb6"
+    },
+    "nov-jobs-preview/college-nominal-wages": {
+      "hash": "0a7201ae6b2606f1dd7def724d97c3ad0248f0f4e748c9520b69ab3e120b44d1"
+    },
+    "nov-jobs-preview/inflation-v-wages": {
+      "hash": "0e0b805b8540fffb709da1ab2b72c368b81234833ea461a123d2ad5cdfdd825f"
+    },
+    "nov-jobs-preview/shares-difference": {
+      "hash": "fbaf5329b4630ae14a986ad45546b6200289635380300cee1058964f2410836c"
+    },
+    "rapid-adoption-ai-firms/btos-adoption-by-firm-size": {
+      "hash": "35ae23064421e7d8badaef69b13e9c33f330a697263cf555f171a2f22c51fe89"
+    },
+    "rapid-adoption-ai-firms/btos-adoption-by-industry": {
+      "hash": "3e243c0b44421643056c4beb1d90ea3cbe8b52b678f7ad3c714f8d27d21f8b8c"
+    },
+    "rapid-adoption-ai-firms/hires-vs-ai-adoption": {
+      "hash": "cbd35ae349927d81de520e92ca7b1d0ca39f17357396d39f4c5fda0d7db60b6e"
+    },
+    "rapid-adoption-ai-firms/jolts-hire-rate": {
+      "hash": "d8e8168c3866dc5c8a16f10f72eb76519e99e0eab69cb0b377ddd56054959415"
+    },
+    "rapid-adoption-ai-firms/jolts-layoff-rate": {
+      "hash": "c47825e0949460278e64c5f2cecb59d9cc009ef9906eacf5f27b3451bf45e238"
+    },
+    "rapid-adoption-ai-firms/layoffs-vs-ai-adoption": {
+      "hash": "f34c3416b4cb29f5b444ff6b5b9de95eae0cf3cb405467413eb6bdebc94085d6"
+    },
+    "recession-indicators/cfnai": {
+      "hash": "17d4d18ec7271c293e3896c5c5122f89a784923929b14b4671f769ac5d341698"
+    },
+    "recession-indicators/michez-rule": {
+      "hash": "20a006352dd5941d3b3e36b722a7e7070e27d292bf4153b770d78b1a69e178d5"
+    },
+    "recession-indicators/news-sentiment": {
+      "hash": "a0253baf8c572a2cdfd3e93dc091472c504c654c5f532324a98bf9bd3580867b"
+    },
+    "recession-indicators/sahm-rule": {
+      "hash": "e80456af495044b86ec0d25fece663cdc0bed0dcf8ac43016a14c2b5720d3a8f"
+    },
+    "recession-indicators/ui-percent": {
+      "hash": "0c1dc7b64ed6a5fa556d6ec3796a3a5d2f0aa95022a28d354eb53866cdcace3f"
+    },
+    "recession-indicators/ui-pp": {
+      "hash": "32b050dc36db900ac0cab7b605050f8f338bd64d9e0cd34761fc68176894428e"
+    },
+    "recession-indicators/yield-curve": {
+      "hash": "c1c30aae9a002fb2df1073e8feaea361948a520011e35ae7e5a882439ebea63c"
+    },
+    "revenue-potential-top-taxes/appendix-parameters": {
+      "hash": "097dd36e8439636490dc65db1668f532e6b8c2b2a4a515bc8882890ff79860de"
+    },
+    "revenue-potential-top-taxes/appendix-tax-base-interactions": {
+      "hash": "a20b039da778e9331e851722c968fdb26b4a875ca0844d6f85b9d2c09cf10705"
+    },
+    "revenue-potential-top-taxes/capital-gains-laffer-curve": {
+      "hash": "40bf070a75c79103c79244626d28dbe4ecc183112a476850b3172ecf6d96166a"
+    },
+    "revenue-potential-top-taxes/effective-tax-rates-top-groups": {
+      "hash": "c2c515166b4f8910afbdf744a9f87e69616da60b14633576a057b6efa412cc8d"
+    },
+    "revenue-potential-top-taxes/income-above-top-thresholds": {
+      "hash": "c5549443769de09524a7b90ec957704e17df5169de6089e989dfde170744a344"
+    },
+    "revenue-potential-top-taxes/revenue-by-tax-deemed-realization": {
+      "hash": "db0f5082df3c6c23034a89221d80104f506780c6440303908305ed33fea3ac98"
+    },
+    "revenue-potential-top-taxes/revenue-by-tax-step-up": {
+      "hash": "347600a9e41773eccf478d738ebfb69e6ec46febaf54e9708e9a013c3fceb191"
+    },
+    "scf-2025-tax-takeaways/estate-tax-exemption": {
+      "hash": "395de525cb1d49955815c075755ff8adce3831d55e0456851939d6e6b1ac6134"
+    },
+    "scf-2025-tax-takeaways/home-sale-exclusion": {
+      "hash": "861e0ea8828662f9cf6235e8f3628e52e5555ff4f172bee46dbf1b4e2be66fd6"
+    },
+    "scf-2025-tax-takeaways/roth-ira": {
+      "hash": "4f7dbad22f37b17c3973c15b0e8aa9b7aaed7c7d17ba239f917d791caca12201"
+    },
+    "tariff-model-update-july2026/eta-effect": {
+      "hash": "9d3d66ccd76ffc703b18136e1bc8d5d7e0d810d76ac3858e854667661c643f6e"
+    },
+    "tariff-model-update-july2026/etas": {
+      "hash": "05e3e24546bab9a484a817ae982a8c3eac891c5eac48491a1acbea29a9e1e0cf"
+    },
+    "tariff-model-update-july2026/etr-vintages": {
+      "hash": "7853abd0cfe247eb51d72b0ad7ff954ea73d86ec48b12b2f638e4f3c7302ead3"
+    },
+    "tariff-model-update-july2026/headline-results": {
+      "hash": "45e360d1d81569902dcee5d3b55c2fcd17c7475f369eab89faeca5dbf8a73fc5"
+    },
+    "tariff-model-update-july2026/price-waterfall": {
+      "hash": "921665c2d4d69c3104e5173b95ad9d0afaa8595c6bc5a6ea1bbaa19d45f5b8bd"
+    },
+    "tariff-model-update-july2026/update-decomposition": {
+      "hash": "737dc866779837cdeb5b3ef800431e8cf1c50fa551a8161484fc059fc06be2dc"
+    },
+    "ui-recipiency/appendix-figure-1-job-losers-share": {
+      "hash": "2599e09312370c904509b5a79941859da8578e4dbf43c4b45f3b94545b7b150a"
+    },
+    "ui-recipiency/figure-1-insured-vs-total-unemployment": {
+      "hash": "474959656211e5f9f2df803ba4487e9d11bc151fe4811a84739d06976d9d1c22"
+    },
+    "ui-recipiency/figure-2-long-term-unemployment-share": {
+      "hash": "75d5f2520b6a898bfafc13e96343976d8001ffd2bd45eb1d3012919b3d3bbf74"
+    },
+    "ui-recipiency/figure-3-indexed-claims-vs-unemployment": {
+      "hash": "20b8a998a3b746b645754dcf076f178a4f6c4a09e2db5cd3c01ac969fb33b4b9"
+    }
+  }
+}
