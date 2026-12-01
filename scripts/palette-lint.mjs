@@ -69,7 +69,6 @@ const TOTAL_LINE_REASON =
 
 export const PALETTE_EXCEPTIONS = [
   { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/btos-adoption-by-industry/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
-  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/btos-adoption-by-firm-size/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
   { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/jolts-hire-rate/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
   { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/jolts-layoff-rate/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
   { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/hires-vs-ai-adoption/chart.yaml", field: "series_colors", key: "Total private", value: "black", reason: TOTAL_LINE_REASON },
