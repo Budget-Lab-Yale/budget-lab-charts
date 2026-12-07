@@ -1,7 +1,7 @@
-title: ""                    # FILL IN: article title (should match the published title exactly)
-slug: k-consumption          # must equal this folder's name; permanent
-date: ""                     # FILL IN: "YYYY-MM-DD" -- and move this folder to charts/articles/<yyyy>/<mm>/ to match
-url: ""                      # leave empty until the article is live
+title: "What do we know about “K-shaped” spending from survey evidence?"                   
+slug: k-consumption        
+date: ""                  
+url: "https://budgetlab.yale.edu/research/what-do-we-know-about-k-shaped-spending-survey-evidence"                    
 
 figures:
   expen-change-and-shares: "Figure 1"
