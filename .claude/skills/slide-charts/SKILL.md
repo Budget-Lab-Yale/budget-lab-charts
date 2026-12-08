@@ -37,8 +37,8 @@ Name the folder after the figure in kebab-case: `<deck folder>\Slide charts\<nam
 - **New data:** run a short intake: chart type (line, area, bar, stacked, scatter, dotplot;
   small multiples are `columns.facet` on one of these, not a chart type), title, subtitle with
   units, series order, colors. Colors come from the
-  categorical ramp only (`blue amber violet green red rose russet`; never `navy`/`sky`/`grey`/`black`
-  as series colors). Write `chart.yaml` and `data.csv` in the working folder. The schema is
+  categorical ramp only (`blue amber violet green red rose russet`; never `navy`/`sky`/`black`
+  as series colors; `grey` only for a residual/context series). Write `chart.yaml` and `data.csv` in the working folder. The schema is
   `ENGINE-CONFIG-SPEC.md`, which is strict, so never invent a field.
 
 ## 3. Render and look
