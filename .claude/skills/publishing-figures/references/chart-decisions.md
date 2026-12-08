@@ -156,8 +156,8 @@ style:
 
 | Group | Tokens | Use for |
 |---|---|---|
-| **Categorical ramp** (positions 1-7, applied in order) | `blue`, `amber`, `violet`, `green`, `red`, `rose`, `russet` | Series. **The only tokens eligible for `series_colors` / `category_colors`.** Each has a `-light` variant and a full tonal tier set (`blue-500`). Aliases: `purple`→violet, `pink`→rose, `yellow`→amber, `brown`→russet. |
-| **Role colors** | `grey`, `black` | Chrome, not data. `grey` is annotations and reference lines; `black` is a baseline/total/threshold line. **Never a series color.** |
+| **Categorical ramp** (positions 1-7, applied in order) | `blue`, `amber`, `violet`, `green`, `red`, `rose`, `russet` | Series. **The only hues eligible for `series_colors` / `category_colors`** (plus `grey`, below). Each has a `-light` variant and a full tonal tier set (`blue-500`). Aliases: `purple`→violet, `pink`→rose, `yellow`→amber, `brown`→russet. |
+| **Role colors** | `grey`, `black` | Chrome. `grey` is annotations and reference lines; `black` is a baseline/total/threshold line and **never a series color**. `grey` is also allowed on a series, but only for a residual or context series that should recede (e.g. "Everyone else" in a stack). |
 | **Brand** | `navy`, `sky` | Organizational identity — logo, chrome. **Not data, and never a series color.** `navy` is not in the categorical ramp and has no ramp position. |
 
 The ramp order is meaningful: position 1 (`blue`) is the lead series, position 2 (`amber`) the
@@ -166,7 +166,8 @@ leave it alone.
 
 Note that CONFIG-SPEC.md lists `black`, `grey`, `navy`, `sky` together under "Neutrals and brand."
 That is a statement of what the engine *accepts*, not of what a figure *should* use. The engine
-resolves all of them; only the ramp belongs in `series_colors`.
+resolves all of them; only the ramp, plus `grey` for a receding residual series, belongs in
+`series_colors`.
 
 Three engine options change the assignment without naming colours, so they need no override
 reason:
@@ -209,7 +210,8 @@ Two further rules that hold regardless:
   accepts hex — that is not a licence to use it here. Map a requested color to the nearest token.
   Write a hex only if the user insists after being told why, never reach for one yourself, and
   never leave a hex the engine assigned when a token is available.
-- **Never a role or brand token in `series_colors`** (`grey`, `black`, `navy`, `sky`). If a user
+- **Never a brand token or `black` in `series_colors`** (`black`, `navy`, `sky`); `grey` only for a
+  residual/context series. If a user
   asks for one, say what it is for and offer the nearest ramp hue — `navy` → `blue`, and note that
   the two are close enough that the difference reads as inconsistency rather than intent.
 
