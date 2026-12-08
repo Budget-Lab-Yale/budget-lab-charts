@@ -12,8 +12,8 @@ name: CI
 #   * Chromium is only installed when `thumbs --plan` reports a cache miss, and then only the
 #     headless shell, from a version-keyed cache. Thumbnails are content-addressed and carried
 #     forward from gh-pages, so a PR renders them once and its merge reuses them.
-#   * setup-node pins no version: the runner image's Node (>= 20) is already in place, while
-#     requesting an exact version downloads a second copy every job.
+#   * setup-node asks for Node 24 (the engine's `engines` floor since 1.19.0), not an exact
+#     version: a major already in the runner's tool cache is used without a download.
 #
 # catalog/index.json is generated, not committed: both build jobs run `npm run catalog` before
 # `npm run site`, which copies it into _site/. Committing it instead made every figure retitle a
@@ -47,18 +47,22 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
+          node-version: "24"
           cache: "npm"
       - name: Install (engine over HTTPS)
         run: |
-          node --version   # the image's Node, not a downloaded one; must satisfy engines >= 20
+          node --version   # must satisfy engines >= 24
           git config --global url."https://github.com/".insteadOf ssh://git@github.com/
           git config --global url."https://github.com/".insteadOf git@github.com:
           npm ci
-      # Scoped to this one file rather than `npm test`: the palette lint is pure and fast, while
+      # Scoped to named files rather than `npm test`: these are pure, fast and network-free, while
       # dev-server.test.mjs boots a real HTTP server and has never been a required check. Widening
-      # the gate to all tests is a separate decision.
-      - name: Unit tests (palette lint)
-        run: node --test --test-concurrency=1 scripts/palette-lint.test.mjs
+      # the gate to all tests is a separate decision. The slides files gate the CLAUDE.md invariant
+      # that scripts/slides/ never touches charts/ (assertOutsideArchive) and the frame geometry.
+      # static-block.test.mjs gates the no-JS fallback's escaping, link allowlist and idempotent
+      # strip-and-insert on every chart page.
+      - name: Unit tests (palette lint, slides archive guard and frames, static fallback)
+        run: node --test --test-concurrency=1 scripts/palette-lint.test.mjs scripts/slides/paths.test.mjs scripts/slides/frames.test.mjs test/static-block.test.mjs
       - run: npm run validate
 
   # ── Per-PR live preview ───────────────────────────────────────────────────
@@ -79,6 +83,7 @@ jobs:
       - uses: actions/setup-node@v5
         if: github.event.action != 'closed'
         with:
+          node-version: "24"
           cache: "npm"
       - name: Fetch prior gh-pages state
         if: github.event.action != 'closed'
@@ -90,7 +95,7 @@ jobs:
       - name: Install (engine over HTTPS)
         if: github.event.action != 'closed'
         run: |
-          node --version   # the image's Node, not a downloaded one; must satisfy engines >= 20
+          node --version   # must satisfy engines >= 24
           git config --global url."https://github.com/".insteadOf ssh://git@github.com/
           git config --global url."https://github.com/".insteadOf git@github.com:
           npm ci
@@ -155,6 +160,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
+          node-version: "24"
           cache: "npm"
       - name: Fetch prior gh-pages state
         uses: actions/checkout@v5
@@ -164,7 +170,7 @@ jobs:
         continue-on-error: true   # first ever run has no gh-pages
       - name: Install (engine over HTTPS)
         run: |
-          node --version   # the image's Node, not a downloaded one; must satisfy engines >= 20
+          node --version   # must satisfy engines >= 24
           git config --global url."https://github.com/".insteadOf ssh://git@github.com/
           git config --global url."https://github.com/".insteadOf git@github.com:
           npm ci

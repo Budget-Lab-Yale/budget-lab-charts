@@ -1,0 +1,79 @@
+{
+  "title": "Budget outlook",
+  "subtitle": "Billions of current dollars and percent of GDP, fiscal years 2026–2036",
+  "data": "data.csv",
+  "stub": [
+    "group",
+    "row"
+  ],
+  "header": [
+    "column"
+  ],
+  "value": "value",
+  "column_labels": {
+    "FY2026 (actual)": "FY2026 \\\\ (actual)"
+  },
+  "stub_header": "Concept",
+  "group_order": [
+    "Total revenues",
+    "Total outlays",
+    "Primary outlays (excluding net interest)",
+    "Net interest",
+    "Primary deficit",
+    "Total deficit",
+    "Debt held by the public (end of year)",
+    "Cumulative total deficit from FY2027"
+  ],
+  "row_order": [
+    "Billions of dollars",
+    "Percent of GDP",
+    "Percent"
+  ],
+  "column_order": [
+    "FY2026 (actual)",
+    "FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031",
+    "FY2032",
+    "FY2033",
+    "FY2034",
+    "FY2035",
+    "FY2036"
+  ],
+  "format": {
+    "default": {
+      "type": "number",
+      "decimals": 1,
+      "thousands": true
+    },
+    "rows": {
+      "Billions of dollars": {
+        "decimals": 0
+      }
+    }
+  },
+  "stub_width": 172,
+  "stub_wrap": true,
+  "column_width": {
+    "FY2026 (actual)": 68,
+    "FY2027": 68,
+    "FY2028": 68,
+    "FY2029": 68,
+    "FY2030": 68,
+    "FY2031": 68,
+    "FY2032": 68,
+    "FY2033": 68,
+    "FY2034": 68,
+    "FY2035": 68,
+    "FY2036": 68
+  },
+  "header_max_lines": 2,
+  "column_align": "center",
+  "sticky": {
+    "firstColumn": true
+  },
+  "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
+  "notes": "FY2026 receipts, outlays, and deficit are CBO’s Monthly Budget Review totals; FY2026 net interest is budget function 900 from the Monthly Treasury Statement; FY2026 debt is Treasury’s Debt to the Penny."
+}

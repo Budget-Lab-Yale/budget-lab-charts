@@ -23,6 +23,12 @@
  *     absurd, and no archive spec sets it, so it stays out until house style rules on waterfalls.
  *   - `barStack.mono.base` needs no help: `monoBaseError` already restricts it to the 7 hue
  *     families plus the 4 aliases, which IS ramp membership.
+ *   - `series_ramp` needs no help either: the engine's schema limits it to the same hue families
+ *     and aliases, and the shades it picks are tiers or engine-computed in-betweens.
+ *   - `series_groups[].color` colours CONTEXT series drawn beneath the story lines. Its default is
+ *     the annotation neutral (#BBBBBB), and `grey` is the natural explicit value, so ramp membership
+ *     is the wrong test for it. `palette: extended` hues are engine-computed, never authored. Both
+ *     stay out, as `title_selectors` does below.
  *   - Fields are matched by an explicit allow-list, never by a `/colou?r/` key regex —
  *     `color_legend_title` holds a legend heading ("AI speed") and a regex would fail two
  *     published figures on it.
@@ -35,12 +41,10 @@
  *     to revisit. (The redundant-ramp warning below does stay silent when a selector is present,
  *     since the accent means the engine would NOT assign the ramp colours.)
  *   - Narrowing `bar_color`/`category_colors` to the chart types that actually paint them was
- *     argued for on the grounds that a grouped bar ignores both. Declined: the applicability rule
- *     is documented WRONG — ENGINE-CONFIG-SPEC calls `category_colors` single-series-bar-only, yet
- *     `waterfall.ts` honours it and a published waterfall relies on it, and `validate.ts` has no
- *     chart-type gate at all. Inferring "inert" from the doc would itself be a false-positive
- *     source, and an off-palette value in a governed field is worth surfacing even when it happens
- *     to paint nothing. PALETTE_EXCEPTIONS covers a genuine case.
+ *     argued for on the grounds that a grouped bar ignores both. Declined: `category_colors` paints
+ *     single-series bars AND waterfalls (a published waterfall relies on it), and an off-palette
+ *     value in a governed field is worth surfacing even when it happens to paint nothing.
+ *     PALETTE_EXCEPTIONS covers a genuine case.
  */
 
 import { readFileSync } from "node:fs";
@@ -52,7 +56,7 @@ export const SERIES_COLOR_FIELDS = ["series_colors", "category_colors", "bar_col
 /**
  * Documented exceptions. An off-ramp series color fails until it is listed HERE with a reason, so
  * every exception is a reviewed decision that shows up in a diff rather than a silent override.
- * Empty today: the archive is fully on-ramp.
+ * The only entries are the overall/total lines of rapid-adoption-ai-firms (see their reason).
  *
  * Shape: { spec, field, key, value, reason }
  *   spec  — repo-relative posix path of the spec file
@@ -60,7 +64,16 @@ export const SERIES_COLOR_FIELDS = ["series_colors", "category_colors", "bar_col
  *   key   — the series/category name, or null for the scalar `bar_color`
  *   value — the exact value being allowed
  */
-export const PALETTE_EXCEPTIONS = [];
+const TOTAL_LINE_REASON =
+  "Overall/total line drawn bold black over the industry lines, as in the published jolts-btos figures it reproduces: black is the total-line role colour, used here for exactly that.";
+
+export const PALETTE_EXCEPTIONS = [
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/btos-adoption-by-industry/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/jolts-hire-rate/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/jolts-layoff-rate/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/hires-vs-ai-adoption/chart.yaml", field: "series_colors", key: "Total private", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/layoffs-vs-ai-adoption/chart.yaml", field: "series_colors", key: "Total private", value: "black", reason: TOTAL_LINE_REASON },
+];
 
 /**
  * Problems with the exception LIST itself, checked once per run rather than per spec.

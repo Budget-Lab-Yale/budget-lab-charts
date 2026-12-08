@@ -1,0 +1,66 @@
+chartType: line
+xAxisType: quarterly
+title: BTOS adoption rate overall and by industry
+columns:
+  x: quarter
+  value: value
+  series: sector
+value_suffix: "%"
+series_order:
+  - "10"
+  - "11"
+  - "21"
+  - "22"
+  - "23"
+  - "31"
+  - "42"
+  - "44"
+  - "48"
+  - "51"
+  - "52"
+  - "53"
+  - "54"
+  - "55"
+  - "56"
+  - "61"
+  - "62"
+  - "71"
+  - "72"
+  - "81"
+series_labels:
+  "10": Overall
+  "11": Agriculture, forestry, fishing and hunting
+  "21": Mining, quarrying, and oil and gas extraction
+  "22": Utilities
+  "23": Construction
+  "31": Manufacturing (31–33)
+  "42": Wholesale trade
+  "44": Retail trade (44–45)
+  "48": Transportation and warehousing (48–49)
+  "51": Information
+  "52": Finance and insurance
+  "53": Real estate and rental and leasing
+  "54": Professional, scientific, and technical services
+  "55": Management of companies and enterprises
+  "56": Administrative and support and waste management and remediation services
+  "61": Educational services
+  "62": Health care and social assistance
+  "71": Arts, entertainment, and recreation
+  "72": Accommodation and food services
+  "81": Other services (except public administration)
+series_colors:
+  "10": black
+series_styles:
+  "10":
+    bold: true
+series_groups:
+  - label: Individual sectors
+    series: rest
+annotations:
+  xAxis:
+    - x: 2025Q4
+      label: Question change
+      style: dashed
+note: Respondents indicating that they don’t know whether they have used AI are omitted from the calculation. The vertical dashed line denotes a change in questionnaire wording that increased measured adoption.
+source: U.S. Census Bureau, Business Trends and Outlook Survey (BTOS); Authors' calculations.
+data: data.csv

@@ -1,0 +1,24 @@
+{
+  "chartType": "line",
+  "title": "Receipts, primary outlays, and net interest",
+  "subtitle": "Percent of GDP, fiscal years 2026\u20132036",
+  "xAxisType": "temporal",
+  "x_ticks": "data",
+  "columns": {
+    "x": "year",
+    "value": "value",
+    "series": "series"
+  },
+  "value_suffix": "%",
+  "tooltip_decimals": 1,
+  "x_axis_title": "Fiscal year",
+  "legendPosition": "top",
+  "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
+  "note": "FY2026 values are actual. FY2026 receipts and outlays are CBO\u2019s Monthly Budget Review totals, and FY2026 net interest is budget function 900 from the Monthly Treasury Statement. Primary outlays are total outlays excluding net interest. Outlays are not adjusted for CBO\u2019s payment-timing shifts, which raise them in FY2028, FY2033, and FY2034 and lower them in FY2029 and FY2035, by up to 0.4 percent of GDP.",
+  "data": "data.csv",
+  "series_order": [
+    "Total revenues",
+    "Primary outlays",
+    "Net interest"
+  ]
+}

@@ -1,0 +1,52 @@
+chartType: line
+xAxisType: quarterly
+title: JOLTS hire rate overall and by industry
+columns:
+  x: quarter
+  value: value
+  series: sector
+value_suffix: "%"
+series_order:
+  - "10"
+  - "11"
+  - "23"
+  - "30"
+  - "42"
+  - "44"
+  - "48"
+  - "51"
+  - "52"
+  - "53"
+  - "54"
+  - "61"
+  - "62"
+  - "71"
+  - "72"
+  - "81"
+series_labels:
+  "10": Total private
+  "11": Mining and logging
+  "23": Construction
+  "30": Manufacturing
+  "42": Wholesale trade
+  "44": Retail trade
+  "48": Transportation, warehousing, and utilities
+  "51": Information
+  "52": Finance and insurance
+  "53": Real estate and rental and leasing
+  "54": Professional and business services
+  "61": Private educational services
+  "62": Health care and social assistance
+  "71": Arts, entertainment, and recreation
+  "72": Accommodation and food services
+  "81": Other services
+series_colors:
+  "10": black
+series_styles:
+  "10":
+    bold: true
+series_groups:
+  - label: Individual sectors
+    series: rest
+source: U.S. Bureau of Labor Statistics, Job Openings and Labor Turnover Survey (JOLTS).
+data: data.csv

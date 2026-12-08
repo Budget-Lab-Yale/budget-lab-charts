@@ -6,7 +6,7 @@
   "description": "Budget Lab chart archive — versioned chart specs + data, built and published by budget-lab-chart-engine.",
   "license": "UNLICENSED",
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
   },
   "scripts": {
     "validate": "node scripts/validate-all.mjs",
@@ -18,10 +18,12 @@
     "thumbs": "node scripts/thumbs.mjs",
     "all": "npm run catalog && npm run vendor-spec && npm run validate && npm run build && npm run site && npm run assets && npm run thumbs",
     "dev": "node scripts/dev-server.mjs",
-    "test": "node --test --test-concurrency=1"
+    "test": "node --test --test-concurrency=1",
+    "slides:preflight": "node scripts/slides/preflight.mjs"
   },
   "dependencies": {
-    "budget-lab-chart-engine": "github:Budget-Lab-Yale/budget-lab-chart-engine#v1.15.0"
+    "budget-lab-chart-engine": "github:Budget-Lab-Yale/budget-lab-chart-engine#v1.21.0",
+    "yaml": "^2.9.0"
   },
   "devDependencies": {
     "playwright": "^1.61.0"

@@ -1,0 +1,53 @@
+{
+  "title": "Summary of the November 2026 baseline",
+  "subtitle": "Billions of current dollars and percent of GDP, fiscal years",
+  "data": "data.csv",
+  "stub": [
+    "group",
+    "row"
+  ],
+  "header": [
+    "column"
+  ],
+  "value": "value",
+  "column_labels": {
+    "FY2026 (actual)": "FY2026 \\\\ (actual)"
+  },
+  "group_order": [
+    "Total revenues",
+    "Total outlays",
+    "Total deficit",
+    "Debt held by the public",
+    "Real GDP growth"
+  ],
+  "row_order": [
+    "Billions of dollars",
+    "Percent of GDP",
+    "Percent"
+  ],
+  "column_order": [
+    "FY2026 (actual)",
+    "FY2027",
+    "FY2031",
+    "FY2036",
+    "FY2027–2036"
+  ],
+  "format": {
+    "default": {
+      "type": "number",
+      "decimals": 1,
+      "thousands": true
+    },
+    "rows": {
+      "Billions of dollars": {
+        "decimals": 0
+      }
+    }
+  },
+  "column_align": "center",
+  "sticky": {
+    "firstColumn": true
+  },
+  "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
+  "notes": "FY2026 receipts, outlays, and deficit are CBO’s Monthly Budget Review totals; FY2026 debt is Treasury’s Debt to the Penny."
+}

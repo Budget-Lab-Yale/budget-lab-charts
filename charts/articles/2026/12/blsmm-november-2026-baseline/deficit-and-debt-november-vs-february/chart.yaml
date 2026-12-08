@@ -1,0 +1,46 @@
+{
+  "chartType": "line",
+  "title": "Total deficit and debt held by the public",
+  "subtitle": "Percent of GDP, November baseline versus February 2026 baseline, fiscal years 2026\u20132036",
+  "xAxisType": "temporal",
+  "x_ticks": "data",
+  "columns": {
+    "x": "year",
+    "value": "value",
+    "series": "series",
+    "facet": "panel"
+  },
+  "value_suffix": "%",
+  "tooltip_decimals": 1,
+  "x_axis_title": "Fiscal year",
+  "legendPosition": "top",
+  "source": "The Budget Lab; CBO; U.S. Department of the Treasury; BEA; Federal Reserve Bank of Philadelphia.",
+  "note": "November FY2026 values are actual, with the deficit from CBO\u2019s Monthly Budget Review and debt from Treasury\u2019s Debt to the Penny. February FY2026 values are the February projection. The February 2026 baseline was calibrated to CBO\u2019s February 2026 projections and covered FY2026\u20132035, so its lines end in FY2035. Deficits are not adjusted for CBO\u2019s payment-timing shifts.",
+  "data": "data.csv",
+  "small_multiples": {
+    "columns": 2,
+    "mode": "per-pane",
+    "pane_order": [
+      "Total deficit",
+      "Debt held by the public"
+    ]
+  },
+  "series_order": [
+    "November 2026",
+    "February 2026"
+  ],
+  "series_styles": {
+    "February 2026": {
+      "dashed": true
+    }
+  },
+  "annotations": {
+    "yAxis": [
+      {
+        "y": 0,
+        "style": "solid",
+        "facet": "Total deficit"
+      }
+    ]
+  }
+}
