@@ -165,6 +165,27 @@ test("does not touch annotation, shading, overlay or marker colors", () => {
   assert.deepEqual(lint(spec).warnings, []);
 });
 
+for (const value of ["grey", "gray"]) {
+  test(`allows "${value}" in every governed field (a muted residual/context series)`, () => {
+    for (const spec of [
+      { series_colors: { "Everyone else": value } },
+      { category_colors: { Other: value } },
+      { bar_color: value },
+    ]) {
+      assert.deepEqual(lint(spec).errors, [], JSON.stringify(spec));
+      assert.deepEqual(lint(spec).warnings, [], JSON.stringify(spec));
+    }
+  });
+}
+
+test("only the exact token is allowed: a padded or capitalised grey still fails", () => {
+  // Mirrors the engine's exact `value in TBL_COLORS` lookup: " grey " and "Grey" miss the house
+  // token and fall through to the CSS keyword, which is a different colour.
+  for (const value of [" grey ", "Grey", "darkgrey"]) {
+    assert.equal(lint({ series_colors: { A: value } }).errors.length, 1, JSON.stringify(value));
+  }
+});
+
 test("does not mistake color_legend_title for a color field", () => {
   // Its value is a legend heading ("AI speed"). A /colou?r/ key regex would fail two real figures.
   const spec = { color_legend_title: "AI speed" };
@@ -186,8 +207,6 @@ test("rejects navy on a series, naming what navy is for", () => {
 
 for (const [value, phrase] of [
   ["sky", /brand accent/],
-  ["grey", /muted neutral/],
-  ["gray", /muted neutral/],
   ["black", /baseline\/total\/threshold/],
 ]) {
   test(`rejects "${value}" on a series`, () => {
@@ -497,14 +516,19 @@ test("the ramp is derived from the pinned engine, in position order", () => {
 });
 
 test("brand and role tokens are known, so errors can say what they are for", () => {
-  for (const n of ["navy", "sky", "grey", "gray", "black"]) {
+  for (const n of ["navy", "sky", "black"]) {
     assert.ok(palette.offRampNames.has(n), `${n} must be classified`);
     assert.ok(palette.offRampNames.get(n).what, `${n} must carry a role description`);
+  }
+  for (const n of ["grey", "gray"]) {
+    assert.ok(!palette.offRampNames.has(n), `${n} is an allowed neutral, not an off-ramp name`);
+    assert.ok(palette.neutralNames.has(n), `${n} must be an allowed neutral`);
   }
 });
 
 test("classifyColor separates the five outcomes", () => {
   assert.equal(classifyColor("blue", palette).kind, "ramp-name");
+  assert.equal(classifyColor("grey", palette).kind, "neutral-name");
   assert.equal(classifyColor("#0072B2", palette).kind, "ramp-hex");
   assert.equal(classifyColor("navy", palette).kind, "off-ramp-name");
   assert.equal(classifyColor("#123456", palette).kind, "off-ramp-hex");

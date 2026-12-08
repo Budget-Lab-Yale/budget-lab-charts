@@ -34,8 +34,9 @@ prompts (see the `gpt-review` skill). Add to it when a bug or a review reveals a
   stage covers strictly fewer specs in CI than locally.
 - **Series colors come from the categorical ramp** (`blue amber violet green red rose russet`, plus
   the `purple/pink/yellow/brown` aliases, each with a `-light` variant and eight tonal tiers).
-  `navy` and `sky` are BRAND tokens and `grey`/`black` are role colors — none of them is a series
-  color. Gated by `scripts/palette-lint.mjs`; a genuine exception goes in `PALETTE_EXCEPTIONS` with
+  `navy` and `sky` are BRAND tokens and `black` is a role color — none of them is a series color.
+  `grey`/`gray` is the one neutral allowed on a series, for a residual or context series that should
+  recede (e.g. "Everyone else" in a stack). Gated by `scripts/palette-lint.mjs`; a genuine exception goes in `PALETTE_EXCEPTIONS` with
   a reason. Note the engine deliberately accepts raw hex and 147 CSS keywords — `colorRefError`
   checks only that a color *resolves*, so "the engine accepts it" says nothing about house style.
   Slide renders under scripts/slides warn instead of fail for specs captured from an interactive

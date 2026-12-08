@@ -150,13 +150,15 @@ export function buildPalette(repoRoot) {
     }
   }
 
+  // The muted neutral, allowed on a series for a residual or context segment ("Everyone else") that
+  // should recede behind the series carrying the story. Off the ramp, so it takes no ramp slot.
+  const neutralNames = new Set(["grey", "gray"]);
+
   // Named tokens that RESOLVE but are not series colors. Kept explicit so the error can say what
   // each one is actually for, rather than "not in the ramp".
   const offRampNames = new Map([
     ["navy", { hex: json.brand?.navy?.hex?.toLowerCase(), what: "a brand color (headings, UI accents)" }],
     ["sky", { hex: json.brand?.sky?.hex?.toLowerCase(), what: "a brand accent used in the logo" }],
-    ["grey", { hex: json.structural?.text_muted?.hex?.toLowerCase?.() ?? json.structural?.text_muted, what: "the muted neutral, for annotations and chrome" }],
-    ["gray", { hex: json.structural?.text_muted?.hex?.toLowerCase?.() ?? json.structural?.text_muted, what: "the muted neutral, for annotations and chrome" }],
     ["black", { hex: json.structural?.mark_black?.hex?.toLowerCase?.() ?? json.structural?.mark_black, what: "the baseline/total/threshold mark color" }],
   ]);
 
@@ -175,7 +177,7 @@ export function buildPalette(repoRoot) {
     }
   }
 
-  return { rampNames, rampHexes, offRampNames, hueNames, rampOrder: hueNames, hexToNames };
+  return { rampNames, rampHexes, neutralNames, offRampNames, hueNames, rampOrder: hueNames, hexToNames };
 }
 
 const HEX_RE = /^#[0-9a-f]{3,8}$/i;
@@ -210,6 +212,7 @@ export function classifyColor(value, palette) {
   // keyword, so the series paints CSS blue #0000FF rather than the house blue #0072B2. Trimming
   // here would classify it on-ramp and hide a genuinely off-palette render.
   if (palette.rampNames.has(value)) return { kind: "ramp-name" };
+  if (palette.neutralNames.has(value)) return { kind: "neutral-name" };
 
   const off = palette.offRampNames.get(value);
   if (off) return { kind: "off-ramp-name", what: off.what };
@@ -303,7 +306,8 @@ export function lintPaletteUse(spec, specRel, palette, exceptions = PALETTE_EXCE
       sink.push(
         `${specRel}: ${at(field, key)} is "${value}" — ${c.what}, not a series color. ` +
           `Series take the categorical ramp (${palette.hueNames.join(", ")}), each with a -light ` +
-          `variant and tonal tiers. Omit the field to take the ramp in order, or pick a ramp hue.` +
+          `variant and tonal tiers, or \`grey\` for a residual/context series. Omit the field to ` +
+          `take the ramp in order, or pick a ramp hue.` +
           inertNote,
       );
     } else if (c.kind === "off-ramp-hex") {
