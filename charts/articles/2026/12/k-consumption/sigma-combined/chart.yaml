@@ -15,7 +15,7 @@ series_order:                # bottom -> top
 series_colors:
   "Reranked Population (Accrued gains)": blue
   "Reranked Population (Realized gains)": amber
-  "Everyone else": "#BBBBBB"
+  "Everyone else": blue-200
 yAxisPolicy:
   min: 0
   max: 10
