@@ -36,6 +36,10 @@
   --tbl-russet-50:  #FDCAA3;  --tbl-russet-100: #E0AF89;  --tbl-russet-200: #C3946F;  --tbl-russet-300: #A77A56;
   --tbl-russet-400: #8B623F;  --tbl-russet-500: #714A28;  --tbl-russet-600: #563313;  --tbl-russet-700: #3E1E00;
 
+  /* Neutral grey scale: same tiers, no hue. Not categorical; background/context data only. */
+  --tbl-grey-50:  #D4D4D4;  --tbl-grey-100: #B9B9B9;  --tbl-grey-200: #9E9E9E;  --tbl-grey-300: #848484;
+  --tbl-grey-400: #6A6A6A;  --tbl-grey-500: #525252;  --tbl-grey-600: #3B3B3B;  --tbl-grey-700: #262626;
+
   /* ---- Structural (non-data) ---- */
   --tbl-bg:           #FFFFFF;
   --tbl-bg-subtle:    #F6F7F9;
@@ -290,6 +294,20 @@ body {
 .figure-pane svg {
   display: block;
   max-width: 100%;
+}
+/* Horizontal panes (columns.facet on a horizontal bar or stack): one row of panes, 20px apart
+   (HPANE_GAP, horizontal-panes.ts, which renderFigure leaves between their px columns). Each title is
+   section-header type, indented by the live mount to its pane's plot edge. */
+.figure-grid--hpanes {
+  column-gap: 20px;
+  /* Every pane's svg is one height, so bottom-aligned cells start every plot at the same y however
+     many lines a title wraps to: the rows stay level across panes. */
+  align-items: end;
+}
+.figure-pane-title--hpane {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--tbl-text-heading);
 }
 
 /* Scroll wrapper isolates horizontal overflow to the chart region, so the title/subtitle/
