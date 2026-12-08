@@ -8,12 +8,10 @@ columns:
   value: value
   facet: bar
 series_order:                # bottom -> top
-  - Reranked Population (Accrued gains)
-  - Reranked Population (Realized gains)
+  - Reranked population
   - Everyone else
 series_colors:
-  "Reranked Population (Accrued gains)": blue
-  "Reranked Population (Realized gains)": amber
+  "Reranked population": blue
   "Everyone else": grey-100
 yAxisPolicy:
   min: 0
@@ -21,7 +19,7 @@ yAxisPolicy:
 small_multiples:
   columns: 2
   mode: shared
-  pane_order: ["Accrued", "Realized"]
+  pane_order: ["Accrued gains", "Realized gains"]
 note: "The bars show the mean between the share of those reranked into the top decile and those reranked out of it. Those shares are not equal due to population weighting but are similar in magnitude. Accrued gains are a composite variable that includes gains of equity, bonds, and real estate."
 source: "Federal Reserve Survey of Consumer Finance and authors’ calculations"
 data: data.csv
