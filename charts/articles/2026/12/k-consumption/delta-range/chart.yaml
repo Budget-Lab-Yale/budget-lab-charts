@@ -1,0 +1,29 @@
+chartType: dumbbell
+title: "The differences in the average spending needed for the K-shape to appear are not present in the CE, even across groups that are vastly different."
+subtitle: "Spending difference between groups, thousands of dollars"
+xAxisType: categorical
+orientation: horizontal
+columns:
+  category: comparison
+  series: series
+  value: value
+x_order:                     # top -> bottom, as in the script
+  - "Ages 45-54 vs. Ages 55-65"
+  - "Decile 10 vs. 9"
+  - "Decile 10 vs. 1"
+  - "Decile 10 vs. 1 (expenditure)"
+  - "Homeowners vs. Non-homeowners"
+x_labels:
+  "Ages 45-54 vs. Ages 55-65": "Ages 45-54 vs. Ages 55-65 (min: 2013, max: 2025)"
+  "Decile 10 vs. 9": "Decile 10 vs. 9 (min: 2004, max: 2006)"
+  "Decile 10 vs. 1": "Decile 10 vs. 1 (min: 2013, max: 2023)"
+  "Decile 10 vs. 1 (expenditure)": "Decile 10 vs. 1 (expenditure) (min: 2011, max: 2023)"
+  "Homeowners vs. Non-homeowners": "Homeowners vs. Non-homeowners (min: 2020, max: 2007)"
+series_order: [Min, Max]
+series_marker: { Min: hollow, Max: filled }
+value_axis_title: "Difference ($ thousands)"
+value_format: { decimals: 1 }
+tooltip_decimals: 1
+note: "Shows the maximum and minimum spending differences observed in the CE between the designated groups above, in thousands of dollars. Open dot = minimum, filled dot = maximum, 2004-2025."
+source: " BLS Consumer Expenditure Survey and authors’ calculations"
+data: data.csv

@@ -1,0 +1,25 @@
+chartType: stacked
+title: "The addition of realized and accrued capital gains does not lead to large changes in the composition of the top decile."
+subtitle: "Percentage points of the top decile"
+xAxisType: categorical
+columns:
+  x: year
+  series: series
+  value: value
+  facet: bar
+series_order:                # bottom -> top
+  - Reranked population
+  - Everyone else
+series_colors:
+  "Reranked population": blue
+  "Everyone else": grey-100
+yAxisPolicy:
+  min: 0
+  max: 10
+small_multiples:
+  columns: 2
+  mode: shared
+  pane_order: ["Accrued gains", "Realized gains"]
+note: "The bars show the mean between the share of those reranked into the top decile and those reranked out of it. Those shares are not equal due to population weighting but are similar in magnitude. Accrued gains are a composite variable that includes gains of equity, bonds, and real estate."
+source: "Federal Reserve Survey of Consumer Finance and authors’ calculations"
+data: data.csv

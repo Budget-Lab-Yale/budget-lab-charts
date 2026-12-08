@@ -1,0 +1,36 @@
+title: "Appendix Table 1b"  
+subtitle: "Characteristics by the inclusion of Accrued Capital Gains (Portfolio)"
+data: data.csv
+stub: [variable]
+header: [group, statistic]
+value: value
+stub_header: ""
+column_group_order: [Reranked into the top decile, Reranked out of the top decile, Always in the top decile]
+column_order: [Mean, Median]
+row_order:
+  - inc_no_kg
+  - inc_accrued_portfolio
+  - accrued_income_portfolio
+  - stock_tm1_portfolio
+  - portfolio_stock_t
+  - networth
+  - age
+  - occat1
+  - self_emp_mark
+  - Observations
+row_labels:             
+  inc_no_kg: "Income"
+  inc_accrued_portfolio: "Income incl. accrued portfolio income"
+  accrued_income_portfolio: "Accrued portfolio income"
+  stock_tm1_portfolio: "Portfolio value (t-1)"
+  portfolio_stock_t: "Portfolio value (t)"
+  networth: "Net Worth"
+  age: "Age"
+  occat1: "Employment Category"
+  self_emp_mark: "Self Employment"
+format:
+  default: { decimals: 2, thousands: true }
+  rows:
+    Observations: { decimals: 0, thousands: true }
+notes: "Portfolio includes bonds, corporate equities, and real estate accrued values. Characteristics are pooled across all SCF survey years. The N values count the unweighted number of households, not the number of implicates in the sample."                
+source: "Federal Reserve, Survey of Consumer Finance"

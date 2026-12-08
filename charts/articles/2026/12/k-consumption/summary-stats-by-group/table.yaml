@@ -1,0 +1,33 @@
+title: "Appendix Table 1a"        
+subtitle: "Characteristics by the inclusion of Realized Capital Gains Income"
+data: data.csv
+stub: [variable]
+header: [group, statistic]
+value: value
+stub_header: ""
+column_group_order: [Reranked into the top decile, Reranked out of the top decile, Always in the top decile]
+column_order: [Mean, Median]
+row_order:
+  - income
+  - inc_no_kg
+  - kginc
+  - networth
+  - age
+  - occat1
+  - self_emp_mark
+  - Observations
+row_labels:
+  income: "Income"
+  inc_no_kg: "Income (excl. capital gains)"
+  kginc: "Capital Gains Income"
+  networth: "Net Worth"
+  age: "Age"
+  occat1: "Employment Category"
+  self_emp_mark: "Self Employment"
+format:
+  default: { decimals: 2, thousands: true }
+  rows:
+    Observations: { decimals: 0, thousands: true }
+notes: "Characteristics are pooled across all SCF survey years. The N value counts the unweighted number of households in the sample, not the number of implicates."
+source: "Federal Reserve, Survey of Consumer Finance"
+
