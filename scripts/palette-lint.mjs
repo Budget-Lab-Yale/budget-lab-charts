@@ -56,7 +56,8 @@ export const SERIES_COLOR_FIELDS = ["series_colors", "category_colors", "bar_col
 /**
  * Documented exceptions. An off-ramp series color fails until it is listed HERE with a reason, so
  * every exception is a reviewed decision that shows up in a diff rather than a silent override.
- * The only entries are the overall/total lines of rapid-adoption-ai-firms (see their reason).
+ * The entries are the overall/total lines of rapid-adoption-ai-firms and the k-consumption residual
+ * grey (see their reasons).
  *
  * Shape: { spec, field, key, value, reason }
  *   spec  — repo-relative posix path of the spec file
@@ -73,6 +74,7 @@ export const PALETTE_EXCEPTIONS = [
   { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/jolts-layoff-rate/chart.yaml", field: "series_colors", key: "10", value: "black", reason: TOTAL_LINE_REASON },
   { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/hires-vs-ai-adoption/chart.yaml", field: "series_colors", key: "Total private", value: "black", reason: TOTAL_LINE_REASON },
   { spec: "charts/articles/2026/12/rapid-adoption-ai-firms/layoffs-vs-ai-adoption/chart.yaml", field: "series_colors", key: "Total private", value: "black", reason: TOTAL_LINE_REASON },
+  { spec: "charts/articles/2026/12/k-consumption/sigma-combined/chart.yaml", field: "series_colors", key: "Everyone else", value: "grey-100", reason: "Residual \"Everyone else\" segment in a lighter grey tier than plain grey, so it recedes further behind the two reranked series." },
 ];
 
 /**
