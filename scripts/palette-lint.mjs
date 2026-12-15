@@ -18,9 +18,10 @@
  *     `connector`) legitimately carry `grey`, `black`, and `#BBBBBB` — the structural
  *     "annotation_dim" neutral, which has NO palette name at all, so a hex is the only way to spell
  *     it. Policing those fields would manufacture false positives on published figures.
- *   - `waterfall.colors.*` is data, but the engine's own default for `total` is `navy`
- *     (waterfall.ts DEFAULT_TOTAL). Failing a spec for writing down the engine's default would be
- *     absurd, and no archive spec sets it, so it stays out until house style rules on waterfalls.
+ *   - `waterfall.colors.*` is data, but the engine's own default for `total` is `grey` (navy
+ *     before 1.23.0; waterfall.ts DEFAULT_TOTAL). Failing a spec for writing down the engine's
+ *     default would be absurd, and no archive spec sets it, so it stays out until house style rules
+ *     on waterfalls.
  *   - `barStack.mono.base` needs no help: `monoBaseError` already restricts it to the 7 hue
  *     families plus the 4 aliases, which IS ramp membership.
  *   - `series_ramp` needs no help either: the engine's schema limits it to the same hue families
