@@ -1,6 +1,0 @@
-step,value,kind,source,source_field
-March 2026 (Q1 SPF),113.11881150237504,total,wc_shapley,spring_S (debt_gdp)
-Economy and data since March (−2.04),-2.0416072409432524,delta,wc_shapley,"block E, debt_gdp, contribution"
-Lower tariff revenue (+1.80),1.8010823868447732,delta,wc_shapley,"block T, debt_gdp, contribution"
-Higher interest rates (+3.25),3.2513946372323916,delta,wc_shapley,"block R, debt_gdp, contribution"
-November 2026 (Q4 SPF),,total,running total,spring_S + sum of contributions
