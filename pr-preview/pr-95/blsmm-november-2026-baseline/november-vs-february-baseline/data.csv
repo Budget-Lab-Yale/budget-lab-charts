@@ -1,0 +1,100 @@
+row,column,value,source,source_field
+FY2026,"Deficit, Feb ($B)",1852.24050349695,feb,"-BUD, year 2026"
+FY2026,"Deficit, Nov ($B)",1993.0,concept,Total deficit | billions of current dollars | FY2026 actual
+FY2026,Change ($B),140.75949650305006,concept - feb,"Total deficit | billions of current dollars | FY2026 actual minus (-BUD, year 2026)"
+FY2026,"Deficit, Feb (% GDP)",5.803079814210575,feb,"-100*BUD/GDP$, year 2026"
+FY2026,"Deficit, Nov (% GDP)",6.18263131501365,concept,Total deficit | percent of GDP | FY2026 actual
+FY2026,"Net interest, Feb ($B)",1037.81929509443,feb,"NI, year 2026"
+FY2026,"Net interest, Nov ($B)",1051.75396931111,concept,Net interest | billions of current dollars | FY2026 actual
+FY2026,"Debt, Feb (% GDP)",100.332123868586,feb,"D_pct_GDP, year 2026"
+FY2026,"Debt, Nov (% GDP)",100.588007004027,concept,Debt held by the public | percent of GDP | FY2026 actual
+FY2027,"Deficit, Feb ($B)",1884.76924796876,feb,"-BUD, year 2027"
+FY2027,"Deficit, Nov ($B)",1980.68429785304,concept,Total deficit | billions of current dollars | FY2027
+FY2027,Change ($B),95.91504988428005,concept - feb,"Total deficit | billions of current dollars | FY2027 minus (-BUD, year 2027)"
+FY2027,"Deficit, Feb (% GDP)",5.653256153637806,feb,"-100*BUD/GDP$, year 2027"
+FY2027,"Deficit, Nov (% GDP)",5.82034445380779,concept,Total deficit | percent of GDP | FY2027
+FY2027,"Net interest, Feb ($B)",1105.20486431423,feb,"NI, year 2027"
+FY2027,"Net interest, Nov ($B)",1169.37775649832,concept,Net interest | billions of current dollars | FY2027
+FY2027,"Debt, Feb (% GDP)",101.708110023459,feb,"D_pct_GDP, year 2027"
+FY2027,"Debt, Nov (% GDP)",101.10294054628,concept,Debt held by the public | percent of GDP | FY2027
+FY2028,"Deficit, Feb ($B)",2077.27821181322,feb,"-BUD, year 2028"
+FY2028,"Deficit, Nov ($B)",2181.47613659949,concept,Total deficit | billions of current dollars | FY2028
+FY2028,Change ($B),104.19792478627005,concept - feb,"Total deficit | billions of current dollars | FY2028 minus (-BUD, year 2028)"
+FY2028,"Deficit, Feb (% GDP)",5.986684970618735,feb,"-100*BUD/GDP$, year 2028"
+FY2028,"Deficit, Nov (% GDP)",6.13787735520007,concept,Total deficit | percent of GDP | FY2028
+FY2028,"Net interest, Feb ($B)",1214.47791584573,feb,"NI, year 2028"
+FY2028,"Net interest, Nov ($B)",1308.04059755446,concept,Net interest | billions of current dollars | FY2028
+FY2028,"Debt, Feb (% GDP)",103.711947717426,feb,"D_pct_GDP, year 2028"
+FY2028,"Debt, Nov (% GDP)",102.942946183204,concept,Debt held by the public | percent of GDP | FY2028
+FY2029,"Deficit, Feb ($B)",2017.10950814809,feb,"-BUD, year 2029"
+FY2029,"Deficit, Nov ($B)",2099.88546856572,concept,Total deficit | billions of current dollars | FY2029
+FY2029,Change ($B),82.77596041763013,concept - feb,"Total deficit | billions of current dollars | FY2029 minus (-BUD, year 2029)"
+FY2029,"Deficit, Feb (% GDP)",5.5951339843447645,feb,"-100*BUD/GDP$, year 2029"
+FY2029,"Deficit, Nov (% GDP)",5.66083847879094,concept,Total deficit | percent of GDP | FY2029
+FY2029,"Net interest, Feb ($B)",1320.31839924195,feb,"NI, year 2029"
+FY2029,"Net interest, Nov ($B)",1425.86811539344,concept,Net interest | billions of current dollars | FY2029
+FY2029,"Debt, Feb (% GDP)",105.415248827102,feb,"D_pct_GDP, year 2029"
+FY2029,"Debt, Nov (% GDP)",104.291968481134,concept,Debt held by the public | percent of GDP | FY2029
+FY2030,"Deficit, Feb ($B)",2198.87171851053,feb,"-BUD, year 2030"
+FY2030,"Deficit, Nov ($B)",2266.02789905563,concept,Total deficit | billions of current dollars | FY2030
+FY2030,Change ($B),67.15618054509969,concept - feb,"Total deficit | billions of current dollars | FY2030 minus (-BUD, year 2030)"
+FY2030,"Deficit, Feb (% GDP)",5.8722575854600825,feb,"-100*BUD/GDP$, year 2030"
+FY2030,"Deficit, Nov (% GDP)",5.86292021745162,concept,Total deficit | percent of GDP | FY2030
+FY2030,"Net interest, Feb ($B)",1428.76025544158,feb,"NI, year 2030"
+FY2030,"Net interest, Nov ($B)",1537.77734112385,concept,Net interest | billions of current dollars | FY2030
+FY2030,"Debt, Feb (% GDP)",107.363280093135,feb,"D_pct_GDP, year 2030"
+FY2030,"Debt, Nov (% GDP)",105.958394430853,concept,Debt held by the public | percent of GDP | FY2030
+FY2031,"Deficit, Feb ($B)",2285.07948787772,feb,"-BUD, year 2031"
+FY2031,"Deficit, Nov ($B)",2328.73243321262,concept,Total deficit | billions of current dollars | FY2031
+FY2031,Change ($B),43.65294533489987,concept - feb,"Total deficit | billions of current dollars | FY2031 minus (-BUD, year 2031)"
+FY2031,"Deficit, Feb (% GDP)",5.8771058418654745,feb,"-100*BUD/GDP$, year 2031"
+FY2031,"Deficit, Nov (% GDP)",5.78206862786393,concept,Total deficit | percent of GDP | FY2031
+FY2031,"Net interest, Feb ($B)",1545.78698931511,feb,"NI, year 2031"
+FY2031,"Net interest, Nov ($B)",1655.70306523995,concept,Net interest | billions of current dollars | FY2031
+FY2031,"Debt, Feb (% GDP)",109.275255606831,feb,"D_pct_GDP, year 2031"
+FY2031,"Debt, Nov (% GDP)",107.465522000388,concept,Debt held by the public | percent of GDP | FY2031
+FY2032,"Deficit, Feb ($B)",2439.81459800223,feb,"-BUD, year 2032"
+FY2032,"Deficit, Nov ($B)",2458.94390146091,concept,Total deficit | billions of current dollars | FY2032
+FY2032,Change ($B),19.12930345868017,concept - feb,"Total deficit | billions of current dollars | FY2032 minus (-BUD, year 2032)"
+FY2032,"Deficit, Feb (% GDP)",6.045742775922192,feb,"-100*BUD/GDP$, year 2032"
+FY2032,"Deficit, Nov (% GDP)",5.86185505544423,concept,Total deficit | percent of GDP | FY2032
+FY2032,"Net interest, Feb ($B)",1669.30321719806,feb,"NI, year 2032"
+FY2032,"Net interest, Nov ($B)",1779.26373623974,concept,Net interest | billions of current dollars | FY2032
+FY2032,"Debt, Feb (% GDP)",111.327341446295,feb,"D_pct_GDP, year 2032"
+FY2032,"Debt, Nov (% GDP)",109.041007732925,concept,Debt held by the public | percent of GDP | FY2032
+FY2033,"Deficit, Feb ($B)",2784.54615861812,feb,"-BUD, year 2033"
+FY2033,"Deficit, Nov ($B)",2785.76120937511,concept,Total deficit | billions of current dollars | FY2033
+FY2033,Change ($B),1.2150507569899673,concept - feb,"Total deficit | billions of current dollars | FY2033 minus (-BUD, year 2033)"
+FY2033,"Deficit, Feb (% GDP)",6.647840014104046,feb,"-100*BUD/GDP$, year 2033"
+FY2033,"Deficit, Nov (% GDP)",6.37900629067336,concept,Total deficit | percent of GDP | FY2033
+FY2033,"Net interest, Feb ($B)",1785.38517674519,feb,"NI, year 2033"
+FY2033,"Net interest, Nov ($B)",1894.35456718078,concept,Net interest | billions of current dollars | FY2033
+FY2033,"Debt, Feb (% GDP)",113.907183810863,feb,"D_pct_GDP, year 2033"
+FY2033,"Debt, Nov (% GDP)",111.119000484715,concept,Debt held by the public | percent of GDP | FY2033
+FY2034,"Deficit, Feb ($B)",2824.23637571955,feb,"-BUD, year 2034"
+FY2034,"Deficit, Nov ($B)",2802.25265722193,concept,Total deficit | billions of current dollars | FY2034
+FY2034,Change ($B),−22,concept - feb,"Total deficit | billions of current dollars | FY2034 minus (-BUD, year 2034) = -21.983718497619975"
+FY2034,"Deficit, Feb (% GDP)",6.49607194854569,feb,"-100*BUD/GDP$, year 2034"
+FY2034,"Deficit, Nov (% GDP)",6.16538412009781,concept,Total deficit | percent of GDP | FY2034
+FY2034,"Net interest, Feb ($B)",1908.07173195656,feb,"NI, year 2034"
+FY2034,"Net interest, Nov ($B)",2015.83628494373,concept,Net interest | billions of current dollars | FY2034
+FY2034,"Debt, Feb (% GDP)",116.238549574993,feb,"D_pct_GDP, year 2034"
+FY2034,"Debt, Nov (% GDP)",112.931153095066,concept,Debt held by the public | percent of GDP | FY2034
+FY2035,"Deficit, Feb ($B)",2788.03488058758,feb,"-BUD, year 2035"
+FY2035,"Deficit, Nov ($B)",2741.2115025948,concept,Total deficit | billions of current dollars | FY2035
+FY2035,Change ($B),−47,concept - feb,"Total deficit | billions of current dollars | FY2035 minus (-BUD, year 2035) = -46.823377992780024"
+FY2035,"Deficit, Feb (% GDP)",6.17814759225481,feb,"-100*BUD/GDP$, year 2035"
+FY2035,"Deficit, Nov (% GDP)",5.79623282445631,concept,Total deficit | percent of GDP | FY2035
+FY2035,"Net interest, Feb ($B)",2026.0799117683,feb,"NI, year 2035"
+FY2035,"Net interest, Nov ($B)",2131.71702832708,concept,Net interest | billions of current dollars | FY2035
+FY2035,"Debt, Feb (% GDP)",118.163307499411,feb,"D_pct_GDP, year 2035"
+FY2035,"Debt, Nov (% GDP)",114.329827986717,concept,Debt held by the public | percent of GDP | FY2035
+FY2027–2035 cumulative deficit,"Deficit, Feb ($B)",21299.7401872458,feb,"sum of -BUD, years 2027-2035"
+FY2027–2035 cumulative deficit,"Deficit, Nov ($B)",21644.9755059393,concept,Cumulative deficit from FY2027 | billions of current dollars | FY2035
+FY2027–2035 cumulative deficit,Change ($B),+345 (+1.6%),concept - feb,Cumulative deficit from FY2027 FY2035 minus sum of -BUD 2027-2035 = 345.2353186934997; as percent of the February sum = 1.6208428631454634
+FY2027–2035 cumulative deficit,"Deficit, Feb (% GDP)",,,no value defined for this cell
+FY2027–2035 cumulative deficit,"Deficit, Nov (% GDP)",,,no value defined for this cell
+FY2027–2035 cumulative deficit,"Net interest, Feb ($B)",,,no value defined for this cell
+FY2027–2035 cumulative deficit,"Net interest, Nov ($B)",,,no value defined for this cell
+FY2027–2035 cumulative deficit,"Debt, Feb (% GDP)",,,no value defined for this cell
+FY2027–2035 cumulative deficit,"Debt, Nov (% GDP)",,,no value defined for this cell

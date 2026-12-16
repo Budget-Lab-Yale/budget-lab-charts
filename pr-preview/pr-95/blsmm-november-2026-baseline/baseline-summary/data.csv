@@ -1,0 +1,46 @@
+group,row,column,value,source,source_field
+Total revenues,Billions of dollars,FY2026 (actual),5403.0,concept,Total revenues | billions of current dollars | FY2026 actual
+Total revenues,Billions of dollars,FY2027,5936.55117858121,concept,Total revenues | billions of current dollars | FY2027
+Total revenues,Billions of dollars,FY2031,7054.74749379006,concept,Total revenues | billions of current dollars | FY2031
+Total revenues,Billions of dollars,FY2036,8668.47338031511,concept,Total revenues | billions of current dollars | FY2036
+Total revenues,Billions of dollars,FY2027–2036,,concept,no cumulative defined for this row
+Total revenues,Percent of GDP,FY2026 (actual),16.7610421450169,concept,Total revenues | percent of GDP | FY2026 actual
+Total revenues,Percent of GDP,FY2027,17.4448662840689,concept,Total revenues | percent of GDP | FY2027
+Total revenues,Percent of GDP,FY2031,17.5164108935742,concept,Total revenues | percent of GDP | FY2031
+Total revenues,Percent of GDP,FY2036,17.6206730809853,concept,Total revenues | percent of GDP | FY2036
+Total revenues,Percent of GDP,FY2027–2036,,concept,no cumulative defined for this row
+Total outlays,Billions of dollars,FY2026 (actual),7396.0,concept,Total outlays | billions of current dollars | FY2026 actual
+Total outlays,Billions of dollars,FY2027,7917.23547643424,concept,Total outlays | billions of current dollars | FY2027
+Total outlays,Billions of dollars,FY2031,9383.47992700268,concept,Total outlays | billions of current dollars | FY2031
+Total outlays,Billions of dollars,FY2036,11728.3716984564,concept,Total outlays | billions of current dollars | FY2036
+Total outlays,Billions of dollars,FY2027–2036,,concept,no cumulative defined for this row
+Total outlays,Percent of GDP,FY2026 (actual),22.9436734600306,concept,Total outlays | percent of GDP | FY2026 actual
+Total outlays,Percent of GDP,FY2027,23.2652107378767,concept,Total outlays | percent of GDP | FY2027
+Total outlays,Percent of GDP,FY2031,23.2984795214382,concept,Total outlays | percent of GDP | FY2031
+Total outlays,Percent of GDP,FY2036,23.8406227260362,concept,Total outlays | percent of GDP | FY2036
+Total outlays,Percent of GDP,FY2027–2036,,concept,no cumulative defined for this row
+Total deficit,Billions of dollars,FY2026 (actual),1993.0,concept,Total deficit | billions of current dollars | FY2026 actual
+Total deficit,Billions of dollars,FY2027,1980.68429785304,concept,Total deficit | billions of current dollars | FY2027
+Total deficit,Billions of dollars,FY2031,2328.73243321262,concept,Total deficit | billions of current dollars | FY2031
+Total deficit,Billions of dollars,FY2036,3059.89831814127,concept,Total deficit | billions of current dollars | FY2036
+Total deficit,Billions of dollars,FY2027–2036,24704.8738240805,concept,Cumulative deficit from FY2027 | billions of current dollars | FY2036 (ten-year cumulative FY2027-2036)
+Total deficit,Percent of GDP,FY2026 (actual),6.18263131501365,concept,Total deficit | percent of GDP | FY2026 actual
+Total deficit,Percent of GDP,FY2027,5.82034445380779,concept,Total deficit | percent of GDP | FY2027
+Total deficit,Percent of GDP,FY2031,5.78206862786393,concept,Total deficit | percent of GDP | FY2031
+Total deficit,Percent of GDP,FY2036,6.21994964505091,concept,Total deficit | percent of GDP | FY2036
+Total deficit,Percent of GDP,FY2027–2036,,concept,no cumulative defined for this row
+Debt held by the public,Billions of dollars,FY2026 (actual),32425.0125463906,concept,Debt held by the public | billions of current dollars | FY2026 actual
+Debt held by the public,Billions of dollars,FY2027,34405.6968442436,concept,Debt held by the public | billions of current dollars | FY2027
+Debt held by the public,Billions of dollars,FY2031,43281.8187816771,concept,Debt held by the public | billions of current dollars | FY2031
+Debt held by the public,Billions of dollars,FY2036,57129.8863704711,concept,Debt held by the public | billions of current dollars | FY2036
+Debt held by the public,Billions of dollars,FY2027–2036,,concept,no cumulative defined for this row
+Debt held by the public,Percent of GDP,FY2026 (actual),100.588007004027,concept,Debt held by the public | percent of GDP | FY2026 actual
+Debt held by the public,Percent of GDP,FY2027,101.10294054628,concept,Debt held by the public | percent of GDP | FY2027
+Debt held by the public,Percent of GDP,FY2031,107.465522000388,concept,Debt held by the public | percent of GDP | FY2031
+Debt held by the public,Percent of GDP,FY2036,116.129681285509,concept,Debt held by the public | percent of GDP | FY2036
+Debt held by the public,Percent of GDP,FY2027–2036,,concept,no cumulative defined for this row
+Real GDP growth,Percent,FY2026 (actual),2.23466149506346,concept,Real GDP growth | percent per fiscal year | FY2026 actual
+Real GDP growth,Percent,FY2027,2.44266179880839,concept,Real GDP growth | percent per fiscal year | FY2027
+Real GDP growth,Percent,FY2031,2.02524744328225,concept,Real GDP growth | percent per fiscal year | FY2031
+Real GDP growth,Percent,FY2036,1.8710737462394,concept,Real GDP growth | percent per fiscal year | FY2036
+Real GDP growth,Percent,FY2027–2036,,concept,no cumulative defined for this row
