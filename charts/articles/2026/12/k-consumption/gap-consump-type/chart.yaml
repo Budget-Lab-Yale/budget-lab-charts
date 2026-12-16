@@ -1,5 +1,5 @@
 chartType: line
-title: "The difference between the top decile's spending share and the bottom decile's spending share across a vareity of consumption categories has not experienced major changes in the past two decades."        
+title: "The difference between the top decile's spending share and the bottom decile's spending share across a vareity of consumption categories has remained consistent over the past two decades."        
 subtitle: "Values = decile 10 minus decile 1, in shares (0-1)"                  
 xAxisType: temporal
 columns:
