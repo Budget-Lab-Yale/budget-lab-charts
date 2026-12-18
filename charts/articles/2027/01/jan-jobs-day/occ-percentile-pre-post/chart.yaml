@@ -1,6 +1,6 @@
 chartType: line
-title: "Where workers land on the occupational wage ladder, before and after AI"
-subtitle: "Average percentile of the worker's occupation in the distribution of occupation median wages across all 25-54-year-old workers. Dashed line = 50 (the average 25-54 worker)."
+title: "Average percentile rank of occupation median wage by era and group, recent graduates only"
+subtitle: "Percentile rank given within occupation median wage. Dashed line = median wage across all workers ages 25-54."
 xAxisType: categorical
 columns:
   x: position
@@ -60,6 +60,6 @@ tooltip_decimals: 1
 annotations:
   yAxis:
     - { y: 50 }
-note: "Fixes all workers to the median wage in their relative occupation across the 25-54 working population. Workers with 0-5 potential years of experience are then ranked into percentiles given their fixed wage. Workers with 6 or more years of potential experience are shown for comparison. Points are the pre-AI (2016-2019) and post-AI (2023-2026) averages."
+note: "All workers are fixed to their occupation's median wage across the 25-54 working population. Workers with 0-5 potential years of experience are then ranked into percentiles given their fixed wage. Workers with 6 or more years of potential experience are shown for comparison. Points are the pre-AI (2016-2019) and post-AI (2023-2026) average percentiles."
 source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
 data: data.csv
