@@ -1,32 +1,65 @@
-chartType: dumbbell
+chartType: line
 title: "Where workers land on the occupational wage ladder, before and after AI"
-subtitle: "Average percentile of the worker's occupation in the distribution of occupation median wages across all 25-54-year-old workers"
+subtitle: "Average percentile of the worker's occupation in the distribution of occupation median wages across all 25-54-year-old workers. Dashed line = 50 (the average 25-54 worker)."
 xAxisType: categorical
-orientation: vertical
 columns:
-  category: group
+  x: position
   series: series
   value: value
 x_order:
+  - "​"
+  - "Non-college, 0-5"
+  - "​​"
+  - "​​​"
+  - "College, 0-5"
+  - "​​​​"
+  - "​​​​​"
+  - "Non-college, 6+"
+  - "​​​​​​"
+  - "​​​​​​​"
+  - "College, 6+"
+  - "​​​​​​​​"
+x_labels:
+  "​": "Non-college, 0-5 years' experience, pre-AI (2016-2019)"
+  "​​": "Non-college, 0-5 years' experience, post-AI (2023-2026)"
+  "​​​": "College, 0-5 years' experience, pre-AI (2016-2019)"
+  "​​​​": "College, 0-5 years' experience, post-AI (2023-2026)"
+  "​​​​​": "Non-college, 6+ years' experience, pre-AI (2016-2019)"
+  "​​​​​​": "Non-college, 6+ years' experience, post-AI (2023-2026)"
+  "​​​​​​​": "College, 6+ years' experience, pre-AI (2016-2019)"
+  "​​​​​​​​": "College, 6+ years' experience, post-AI (2023-2026)"
+series_order:
+  - "Pre-AI"
+  - "Post-AI"
   - "Non-college, 0-5 years' experience"
   - "College, 0-5 years' experience"
   - "Non-college, 6+ years' experience"
   - "College, 6+ years' experience"
-series_order:
-  - "Pre-AI (2016-2019)"
-  - "Post-AI (2023-2026)"
-series_marker:
-  "Pre-AI (2016-2019)": hollow
-  "Post-AI (2023-2026)": filled
+series_labels:
+  "Pre-AI": "Pre-AI (2016-2019)"
+  "Post-AI": "Post-AI (2023-2026)"
+series_groups:
+  - label: "Change"
+    series:
+      - "Non-college, 0-5 years' experience"
+      - "College, 0-5 years' experience"
+      - "Non-college, 6+ years' experience"
+      - "College, 6+ years' experience"
+no_hover_series:
+  - "Non-college, 0-5 years' experience"
+  - "College, 0-5 years' experience"
+  - "Non-college, 6+ years' experience"
+  - "College, 6+ years' experience"
+points: true
 yAxisPolicy:
   min: 0
   max: 100
+x_axis_title: "Education, years of potential experience"
+y_axis_title: "Average percentile (0-100)"
+tooltip_decimals: 1
 annotations:
   yAxis:
     - { y: 50 }
-value_axis_title: "Average percentile (0-100)"
-value_format: { decimals: 1 }
-tooltip_decimals: 1
 note: "Fixes all workers to the median wage in their relative occupation across the 25-54 working population. Workers with 0-5 potential years of experience are then ranked into percentiles given their fixed wage. Workers with 6 or more years of potential experience are shown for comparison. Points are the pre-AI (2016-2019) and post-AI (2023-2026) averages."
 source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
 data: data.csv

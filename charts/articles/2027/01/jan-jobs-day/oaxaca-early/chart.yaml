@@ -1,4 +1,4 @@
-chartType: bar
+chartType: stacked
 title: "How much of real wage growth came from occupation mix? Workers with 0-5 years' potential experience, 2012-15 to 2016-19"
 subtitle: "Change in mean log real hourly wage (x100)"
 xAxisType: categorical
@@ -10,11 +10,16 @@ x_order:
   - Non-college
   - College
 series_order:
-  - Total wage growth
   - Occupation mix
+  - Other factors
+barStack:
+  netDisplay: text
+  hover: tooltip
+valueLabels:
+  decimals: 1
 yAxisPolicy:
   includeZero: true
 tooltip_decimals: 1
-note: "Oaxaca decomposition of wage growth (Total wage growth bar) over 2012-2015 and 2016-2019 for college and non college workers. The Occupation mix bar measures the effect of workers moving into better or worse paid occupations. Regression controls for age, sex, race, state, hours worked, and detailed education."
+note: "Oaxaca decomposition of wage growth (full bar) over 2012-2015 and 2016-2019 for college and non college workers. The Occupation mix segment measures the effect of workers moving into better or worse paid occupations. Regression controls for age, sex, race, state, hours worked, and detailed education."
 source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
 data: data.csv

@@ -1,9 +1,33 @@
-group,series,value
-"Non-college, 0-5 years' experience",Pre-AI (2016-2019),25.65
-"Non-college, 0-5 years' experience",Post-AI (2023-2026),25.08
-"College, 0-5 years' experience",Pre-AI (2016-2019),62.51
-"College, 0-5 years' experience",Post-AI (2023-2026),61.41
-"Non-college, 6+ years' experience",Pre-AI (2016-2019),37.94
-"Non-college, 6+ years' experience",Post-AI (2023-2026),36.66
-"College, 6+ years' experience",Pre-AI (2016-2019),67.12
-"College, 6+ years' experience",Post-AI (2023-2026),65.32
+position,series,value
+"​","Pre-AI",25.65
+"​","Post-AI",
+"​","Non-college, 0-5 years' experience",25.65
+"Non-college, 0-5","Pre-AI",
+"Non-college, 0-5","Post-AI",
+"​​","Pre-AI",
+"​​","Post-AI",25.08
+"​​","Non-college, 0-5 years' experience",25.08
+"​​​","Pre-AI",62.51
+"​​​","Post-AI",
+"​​​","College, 0-5 years' experience",62.51
+"College, 0-5","Pre-AI",
+"College, 0-5","Post-AI",
+"​​​​","Pre-AI",
+"​​​​","Post-AI",61.41
+"​​​​","College, 0-5 years' experience",61.41
+"​​​​​","Pre-AI",37.94
+"​​​​​","Post-AI",
+"​​​​​","Non-college, 6+ years' experience",37.94
+"Non-college, 6+","Pre-AI",
+"Non-college, 6+","Post-AI",
+"​​​​​​","Pre-AI",
+"​​​​​​","Post-AI",36.66
+"​​​​​​","Non-college, 6+ years' experience",36.66
+"​​​​​​​","Pre-AI",67.12
+"​​​​​​​","Post-AI",
+"​​​​​​​","College, 6+ years' experience",67.12
+"College, 6+","Pre-AI",
+"College, 6+","Post-AI",
+"​​​​​​​​","Pre-AI",
+"​​​​​​​​","Post-AI",65.32
+"​​​​​​​​","College, 6+ years' experience",65.32
