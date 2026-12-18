@@ -1,0 +1,20 @@
+chartType: bar
+title: "How much of real wage growth came from occupation mix? Workers with 0-5 years' potential experience, 2016-19 to 2023-26"
+subtitle: "Change in mean log real hourly wage (x100)"
+xAxisType: categorical
+columns:
+  x: group
+  series: series
+  value: value
+x_order:
+  - Non-college
+  - College
+series_order:
+  - Total wage growth
+  - Occupation mix
+yAxisPolicy:
+  includeZero: true
+tooltip_decimals: 1
+note: "Oaxaca decomposition of wage growth (Total wage growth bar) over the Pre and Post AI periods. The sample considers college and non-college workers with 0-5 years of potential experience. The Occupation mix bar measures the effect of workers moving into better or worse paid occupations. Regression controls for age, sex, race, state, hours worked, and detailed education."
+source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
+data: data.csv

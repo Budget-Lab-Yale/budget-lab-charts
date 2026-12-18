@@ -1,0 +1,10 @@
+title: ""                    # FILL IN: article title (should match the published title exactly)
+slug: jan-jobs-day           # must equal the collection folder's name; permanent
+date: ""                     # FILL IN: "YYYY-MM-DD"
+url: ""                      # leave empty until the article is live
+
+figures:
+  unemployment: "Figure 1"
+  occ-percentile-pre-post: "Figure 2"
+  oaxaca-late: "Figure 3"
+  oaxaca-early: "Figure 4"

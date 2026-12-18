@@ -1,0 +1,25 @@
+chartType: line
+title: "Unemployment rate of early-career workers (0-5 years' experience) by education vs all ages 25-54, 2016-2026"
+subtitle: "12-month moving average, percent. Axis cut off: the 2020-21 peaks run off the top."
+xAxisType: temporal
+columns:
+  x: month
+  series: series
+  value: value
+series_order:
+  - "Non-college, 0-5 years' experience"
+  - "College, 0-5 years' experience"
+  - "All, 25-54"
+series_styles:
+  "All, 25-54": { dashed: true }
+yAxisPolicy:
+  min: 0
+  max: 13
+value_suffix: "%"
+tooltip_decimals: 1
+annotations:
+  bands:
+    - { start: "2025-10-01", end: "2025-11-01", label: "No CPS" }
+note: "Series are unemployment rates for college and non-college workers with 0-5 years of potential experience. There is a gap in October 2025 as there was no CPS data collected in that month."
+source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
+data: data.csv
