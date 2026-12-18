@@ -20,6 +20,6 @@ valueLabels:
 yAxisPolicy:
   includeZero: true
 tooltip_decimals: 1
-note: "Oaxaca decomposition of wage growth (full bar) over 2012-2015 and 2016-2019 for college and non college workers. The Occupation mix segment measures the effect of workers moving into better or worse paid occupations. Regression controls for age, sex, race, state, hours worked, and detailed education."
+note: "Oaxaca decomposition of wage growth (full bar) over 2012-2015 and 2016-2019 for college and non college workers. The Occupation mix segment measures the effect of workers moving into better or worse paid occupations. The sample considers college and non-college workers with 0-5 years of potential experience. Regression controls for age, sex, race, state, hours worked, and detailed education."
 source: "Bureau of Labor Statistics via IPUMS-CPS and authors' calculations."
 data: data.csv
