@@ -1,5 +1,5 @@
 chartType: line
-title: "Average percentile rank of occupation median wage by era and group, recent graduates only"
+title: "Relative to workers overall, recent graduates have moved down the occupational ladder only slightly"
 subtitle: "Percentile rank given within occupation median wage. Dashed line = median wage across all workers ages 25-54."
 xAxisType: categorical
 columns:
