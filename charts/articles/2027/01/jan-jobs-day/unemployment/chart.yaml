@@ -17,9 +17,6 @@ yAxisPolicy:
   max: 13
 value_suffix: "%"
 tooltip_decimals: 1
-annotations:
-  bands:
-    - { start: "2025-10-01", end: "2025-11-01", label: "No CPS" }
 note: "Series are unemployment rates for college and non-college workers with 0-5 years of potential experience. Series are smoothed using a 12-month moving average. There is a gap in October 2025 as there was no CPS data collected in that month."
 source: "Bureau of Labor Statistics via IPUMS-CPS."
 data: data.csv
