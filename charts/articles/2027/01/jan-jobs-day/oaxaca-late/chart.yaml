@@ -21,5 +21,5 @@ yAxisPolicy:
   includeZero: true
 tooltip_decimals: 1
 note: "Oaxaca decomposition of wage growth (full bar) over the Pre and Post AI periods. The sample considers college and non-college workers with 0-5 years of potential experience. The Occupation mix segment measures the effect of workers moving into better or worse paid occupations. Regression controls for age, sex, race, state, hours worked, and detailed education."
-source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
+source: "Bureau of Labor Statistics via IPUMS-CPS and authors' calculations."
 data: data.csv
