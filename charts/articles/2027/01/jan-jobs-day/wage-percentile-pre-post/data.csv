@@ -1,0 +1,33 @@
+position,series,value
+​,Pre-AI,19.59
+​,Post-AI,
+​,"Non-college, 0-5 years' experience",19.59
+"Non-college, 0-5",Pre-AI,
+"Non-college, 0-5",Post-AI,
+​​,Pre-AI,
+​​,Post-AI,19.39
+​​,"Non-college, 0-5 years' experience",19.39
+​​​,Pre-AI,51.67
+​​​,Post-AI,
+​​​,"College, 0-5 years' experience",51.67
+"College, 0-5",Pre-AI,
+"College, 0-5",Post-AI,
+​​​​,Pre-AI,
+​​​​,Post-AI,50.82
+​​​​,"College, 0-5 years' experience",50.82
+​​​​​,Pre-AI,38.02
+​​​​​,Post-AI,
+​​​​​,"Non-college, 6+ years' experience",38.02
+"Non-college, 6+",Pre-AI,
+"Non-college, 6+",Post-AI,
+​​​​​​,Pre-AI,
+​​​​​​,Post-AI,36.07
+​​​​​​,"Non-college, 6+ years' experience",36.07
+​​​​​​​,Pre-AI,67.9
+​​​​​​​,Post-AI,
+​​​​​​​,"College, 6+ years' experience",67.9
+"College, 6+",Pre-AI,
+"College, 6+",Post-AI,
+​​​​​​​​,Pre-AI,
+​​​​​​​​,Post-AI,65.88
+​​​​​​​​,"College, 6+ years' experience",65.88

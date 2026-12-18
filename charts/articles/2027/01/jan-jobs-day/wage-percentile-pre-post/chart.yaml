@@ -1,0 +1,65 @@
+chartType: line
+title: "Where workers' own wages land in the wage distribution, before and after AI"
+subtitle: "Percentile rank of the worker's own hourly wage. Dashed line = the average across all earners ages 25-54."
+xAxisType: categorical
+columns:
+  x: position
+  series: series
+  value: value
+x_order:
+  - "​"
+  - "Non-college, 0-5"
+  - "​​"
+  - "​​​"
+  - "College, 0-5"
+  - "​​​​"
+  - "​​​​​"
+  - "Non-college, 6+"
+  - "​​​​​​"
+  - "​​​​​​​"
+  - "College, 6+"
+  - "​​​​​​​​"
+x_labels:
+  "​": "Non-college, 0-5 years' experience, pre-AI (2016-2019)"
+  "​​": "Non-college, 0-5 years' experience, post-AI (2023-2026)"
+  "​​​": "College, 0-5 years' experience, pre-AI (2016-2019)"
+  "​​​​": "College, 0-5 years' experience, post-AI (2023-2026)"
+  "​​​​​": "Non-college, 6+ years' experience, pre-AI (2016-2019)"
+  "​​​​​​": "Non-college, 6+ years' experience, post-AI (2023-2026)"
+  "​​​​​​​": "College, 6+ years' experience, pre-AI (2016-2019)"
+  "​​​​​​​​": "College, 6+ years' experience, post-AI (2023-2026)"
+series_order:
+  - "Pre-AI"
+  - "Post-AI"
+  - "Non-college, 0-5 years' experience"
+  - "College, 0-5 years' experience"
+  - "Non-college, 6+ years' experience"
+  - "College, 6+ years' experience"
+series_labels:
+  "Pre-AI": "Pre-AI (2016-2019)"
+  "Post-AI": "Post-AI (2023-2026)"
+series_groups:
+  - label: "Change"
+    series:
+      - "Non-college, 0-5 years' experience"
+      - "College, 0-5 years' experience"
+      - "Non-college, 6+ years' experience"
+      - "College, 6+ years' experience"
+no_hover_series:
+  - "Non-college, 0-5 years' experience"
+  - "College, 0-5 years' experience"
+  - "Non-college, 6+ years' experience"
+  - "College, 6+ years' experience"
+points: true
+yAxisPolicy:
+  min: 0
+  max: 100
+x_axis_title: "Education, years of potential experience"
+y_axis_title: "Average percentile (0-100)"
+tooltip_decimals: 1
+annotations:
+  yAxis:
+    - { y: 50 }
+note: "Each worker's hourly wage is ranked against the hourly wages of all 25-54-year-old earners in the same year. Workers with 6 or more years of potential experience are shown for comparison. Points are the pre-AI (2016-2019) and post-AI (2023-2026) average percentiles. CPS outgoing rotation groups; wages imputed by the Census Bureau are excluded."
+source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
+data: data.csv
