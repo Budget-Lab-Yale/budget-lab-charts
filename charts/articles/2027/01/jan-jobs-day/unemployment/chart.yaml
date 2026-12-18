@@ -1,6 +1,6 @@
 chartType: line
-title: "Unemployment rate of early-career workers (0-5 years' experience) by education vs all ages 25-54, 2016-2026"
-subtitle: "12-month moving average, percent. Axis cut off: the 2020-21 peaks run off the top."
+title: "Unemployment for recent college graduates has risen relative to the overall workforce"
+subtitle: "Percent (%)"
 xAxisType: temporal
 columns:
   x: month
@@ -20,6 +20,6 @@ tooltip_decimals: 1
 annotations:
   bands:
     - { start: "2025-10-01", end: "2025-11-01", label: "No CPS" }
-note: "Series are unemployment rates for college and non-college workers with 0-5 years of potential experience. There is a gap in October 2025 as there was no CPS data collected in that month."
-source: "Current Population Survey (IPUMS CPS) and The Budget Lab calculations"
+note: "Series are unemployment rates for college and non-college workers with 0-5 years of potential experience. Series are smoothed using a 12-month moving average. There is a gap in October 2025 as there was no CPS data collected in that month."
+source: "Bureau of Labor Statistics via IPUMS-CPS."
 data: data.csv
